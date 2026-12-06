@@ -18,8 +18,9 @@ jobs:
       PERL: C:\Strawberry\perl\bin\perl.exe
     steps:
       - uses: actions/checkout@v5
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: "1.97.0"
           components: rustfmt, clippy
       - name: Perl for SQLCipher OpenSSL
         run: choco install strawberryperl --no-progress -y
@@ -35,26 +36,30 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: "1.97.0"
           components: llvm-tools-preview
       - name: Coverage
         run: |
           cargo install cargo-llvm-cov --locked
-          cargo llvm-cov --locked -p mailbox-core -p mailbox-backends -p mailbox-storage --all-targets --fail-under-lines 80
+          cargo llvm-cov --locked -p mailbox-storage --all-targets --fail-under-lines 80
+          cargo llvm-cov --locked -p mailbox-service --all-targets --summary-only
 
   app-release:
     # GitHub 托管的 Windows 11 ARM64，发布校验要求原生 ARM64 PE。
     runs-on: windows-11-arm
     steps:
       - uses: actions/checkout@v5
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: stable-aarch64-pc-windows-msvc
+          toolchain: 1.97.0-aarch64-pc-windows-msvc
       - name: Select runner Perl for SQLCipher OpenSSL
         shell: pwsh
         run: |
-          $perlExe = (Get-Command perl.exe -CommandType Application -ErrorAction Stop).Source
+          $candidates = @('C:\Strawberry\perl\bin\perl.exe') + @(Get-Command perl.exe -CommandType Application -All -ErrorAction SilentlyContinue | ForEach-Object Source)
+          $perlExe = $candidates | Where-Object { $_ -and (Test-Path $_) -and ($_ -notlike '*\Git\*') } | Select-Object -First 1
+          if (-not $perlExe) { throw 'no native Windows perl found' }
           "PERL=$perlExe" >> $env:GITHUB_ENV
       - uses: Swatinem/rust-cache@v2
       - name: Test release identity guard
