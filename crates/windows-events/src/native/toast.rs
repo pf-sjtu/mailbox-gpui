@@ -275,9 +275,10 @@ mod tests {
                     .iter()
                     .position(|value| *value == 0)
                     .expect("路径结束符");
+                // 临时目录可能以 8.3 短名（如 RUNNER~1）返回，规范化后再比较。
                 assert_eq!(
-                    PathBuf::from(OsString::from_wide(&buffer[..size])),
-                    moved_exe
+                    std::fs::canonicalize(PathBuf::from(OsString::from_wide(&buffer[..size])))?,
+                    std::fs::canonicalize(&moved_exe)?
                 );
             }
             Ok(())
