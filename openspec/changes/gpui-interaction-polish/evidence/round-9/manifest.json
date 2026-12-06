@@ -1,0 +1,92 @@
+{
+  "round": 9,
+  "scenarios": [
+    {
+      "id": "search-advanced",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f581719c1d9a52a3585673d0b73f93c5f32d8ee28692c38777542bc4ea8a223a",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 5524,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2429,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.823
+    },
+    {
+      "id": "search-advanced-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f489c936cf5cba4b14d422bb06de08924a105eee37f7c8d64921d04f287aa466",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 5268,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2300,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.694
+    },
+    {
+      "id": "search-diagnostic",
+      "width": 1440,
+      "height": 900,
+      "sha256": "fc880b67cd9d303251d10e8a3a59dcb5fdff6fbb0193c07bc05fcc785c97b5c1",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 39516,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2343,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.701
+    }
+  ],
+  "build_error": null,
+  "binary_sha256": "b9fcc764a0c450ef4160508b0945483d2250e866114775110bf3899577736d5f",
+  "native_credential_imports": []
+}

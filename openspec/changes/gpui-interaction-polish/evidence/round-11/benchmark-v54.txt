@@ -1,0 +1,26 @@
+2026-12-05T02:21:03.1941501+08:00
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+    Finished `test` profile [unoptimized] target(s) in 7.38s
+     Running tests\search_index\main.rs (target\debug\deps\search_index-28df350573968608.exe)
+
+running 1 test
+corpus=360 bytes_total=313326 min=279 median=600 p90=1426 max=6443
+v54: db_bytes=2789376 fts_bytes=983040 [("search_index_config", 4096), ("search_index_data", 942080), ("search_index_docsize", 12288), ("search_index_idx", 4096), ("search_index_legacy_config", 4096), ("search_index_legacy_content", 4096), ("search_index_legacy_data", 4096), ("search_index_legacy_docsize", 4096), ("search_index_legacy_idx", 4096)]
+v54 "project" count=126, first_us(p50,p95)=Some((3735, 4529)), next_us(p50,p95)=Some((3496, 4511))
+v54 "会议" count=126, first_us(p50,p95)=Some((5384, 7522)), next_us(p50,p95)=Some((5437, 6451))
+v54 "filename:review" count=90, first_us(p50,p95)=Some((925, 2036)), next_us(p50,p95)=Some((848, 1584))
+v54 "project is:unread" count=126, first_us(p50,p95)=Some((3629, 4651)), next_us(p50,p95)=Some((3472, 4398))
+v54 "project sort:relevance" count=126, first_us(p50,p95)=Some((3606, 4720)), next_us(p50,p95)=Some((3415, 4405))
+v54 "\"The revised\"" count=54, first_us(p50,p95)=Some((3602, 4771)), next_us(p50,p95)=Some((3515, 4614))
+v54 "project -\"The revised\"" count=72, first_us(p50,p95)=Some((3000, 3654)), next_us(p50,p95)=Some((2914, 3566))
+legacy_v53_same_binary: db_bytes=4034560 fts_bytes=2879488 [("search_index_config", 4096), ("search_index_content", 1921024), ("search_index_data", 937984), ("search_index_docsize", 12288), ("search_index_idx", 4096)]
+legacy_v53_same_binary "project" count=126, first_us(p50,p95)=Some((2291, 3054)), next_us(p50,p95)=Some((2109, 3078))
+legacy_v53_same_binary "会议" count=126, first_us(p50,p95)=Some((2498, 3245)), next_us(p50,p95)=Some((2387, 3537))
+legacy_v53_same_binary "\"The revised\"" count=54, first_us(p50,p95)=Some((2230, 3344)), next_us(p50,p95)=Some((2138, 2916))
+upgrade_v54 raw_db_bytes=4481024 reusable_bytes=1617920 wal_sample_peak_bytes=4330152 batch_write_us(p50,p95,max)=(22138,39219,39344)
+upgrade_v54_compacted: db_bytes=2789376 fts_bytes=983040 [("search_index_config", 4096), ("search_index_data", 942080), ("search_index_docsize", 12288), ("search_index_idx", 4096), ("search_index_legacy_config", 4096), ("search_index_legacy_content", 4096), ("search_index_legacy_data", 4096), ("search_index_legacy_docsize", 4096), ("search_index_legacy_idx", 4096)]
+test round11_corpus::round11_storage_and_latency_on_r10_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 11.64s
+
+exit=0

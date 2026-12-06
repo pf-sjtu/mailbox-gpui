@@ -1,0 +1,3 @@
+2026-12-05T09:52:06.3872571+08:00 openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid
+exit=0

@@ -1,0 +1,5 @@
+您好，
+系统检测到账户 noreply16@corp.example.com 异地登录，若非本人操作请访问 http://notice.example.net/detail/zq49a1u7 冻结，或致电 15268500038。
+您的订单已发货，收件人黄国庆，地址南京市辖区远山南路847号23栋855室，联系电话 15268500038。物流详情见 http://notice.example.net/detail/zq49a1u7。
+此致
+敬礼

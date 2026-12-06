@@ -1,0 +1,46 @@
+{
+  "before": {
+    "sha256": "4a1b3383f9a0e4be73e87455995e0c6ff6280517d6473cbe7d251406196a0d7c",
+    "bytes": 99040256,
+    "pe_machine": "0xaa64",
+    "path_from_project": "本地验收产物，未随仓库发布",
+    "verified_frames": [
+      "search-advanced",
+      "search-advanced-dark",
+      "search-sorted",
+      "search-sorted-dark",
+      "sort-menu",
+      "sort-menu-dark",
+      "move-four-batches",
+      "move-four-batches-dark",
+      "dot-hierarchy",
+      "dot-hierarchy-dark"
+    ]
+  },
+  "after": {
+    "sha256": "5efcab9c2ef731fb01d7651bc997b6699eaa248f7e9e3c210535337ad539e523",
+    "bytes": 99084288,
+    "pe_machine": "0xaa64",
+    "path_from_project": "本地验收产物，未随仓库发布",
+    "verified_frames": [
+      "search-advanced",
+      "search-advanced-dark",
+      "search-sorted",
+      "search-sorted-dark",
+      "sort-menu",
+      "sort-menu-dark",
+      "move-four-batches",
+      "move-four-batches-dark",
+      "dot-hierarchy",
+      "dot-hierarchy-dark",
+      "search-filtered",
+      "search-filtered-dark",
+      "search-legacy-sort",
+      "search-legacy-sort-dark",
+      "drag-hierarchy-missing",
+      "drag-hierarchy-missing-dark",
+      "drag-hierarchy-mismatch",
+      "drag-hierarchy-mismatch-dark"
+    ]
+  }
+}

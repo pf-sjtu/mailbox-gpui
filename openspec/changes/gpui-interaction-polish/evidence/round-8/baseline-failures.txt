@@ -1,0 +1,63 @@
+2026-12-05T00:02:06.6884269+08:00
+cargo test -p mailbox-storage --test folders failed_imap_list_parent_restore_rolls_back_rows_and_evidence
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+    Finished `test` profile [unoptimized] target(s) in 2.89s
+     Running tests\folders.rs (target\debug\deps\folders-7bc6241afc6be2e8.exe)
+
+running 1 test
+test failed_imap_list_parent_restore_rolls_back_rows_and_evidence ... FAILED
+
+failures:
+
+---- failed_imap_list_parent_restore_rolls_back_rows_and_evidence stdout ----
+
+thread 'failed_imap_list_parent_restore_rolls_back_rows_and_evidence' (24200) panicked at crates\storage\tests\folders.rs:176:5:
+assertion `left == right` failed
+  left: None
+ right: Some(ae6d6860-6b6a-41b4-a6af-d21b1c0d2aa7)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    failed_imap_list_parent_restore_rolls_back_rows_and_evidence
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `-p mailbox-storage --test folders`
+exit=101
+cargo test -p mailbox-gpui --lib advanced_round_trip
+   Compiling mailbox-gpui v0.1.0 (crates\gpui-app)
+[归档省略重复 MSVC 链接诊断 LNK4204]
+     Running unittests src\lib.rs (target\debug\deps\mailbox_gpui-a6108bf722ba5e71.exe)
+
+running 3 tests
+test views::mail_search::form::tests::advanced_round_trip_preserves_quoted_scopes_and_incomplete_tokens ... FAILED
+test views::mail_search::form::tests::advanced_round_trip_matches_parser_on_seeded_queries ... FAILED
+test views::mail_search::form::tests::advanced_round_trip_preserves_unrepresented_query_conditions ... ok
+
+failures:
+
+---- views::mail_search::form::tests::advanced_round_trip_preserves_quoted_scopes_and_incomplete_tokens stdout ----
+
+thread 'views::mail_search::form::tests::advanced_round_trip_preserves_quoted_scopes_and_incomplete_tokens' (19188) panicked at crates\gpui-app\src\views\mail_search\form.rs:354:13:
+assertion `left == right` failed: in:"""Sales"" ""Ops""" subject:review
+  left: AdvancedSearchQuery { text: "", phrases: [], ordered_terms: [], exclude_terms: [], exclude_phrases: [], account_id: None, folder_id: None, account_names: [], folder_names: ["Sales", "Ops"], folder_display_scopes: [], diagnostics: [], from: None, exclude_from: None, subject: Some("review"), to: None, filename: None, has_attachment: None, unread: None, flagged: None, quick: All, category: None, snoozed_after: None, created_after: None, created_before: None, date_after_epoch: None, date_before_epoch: None, sort: CreatedDesc }
+ right: AdvancedSearchQuery { text: "", phrases: [], ordered_terms: [], exclude_terms: [], exclude_phrases: [], account_id: None, folder_id: None, account_names: [], folder_names: ["\"Sales\" \"Ops\""], folder_display_scopes: [], diagnostics: [], from: None, exclude_from: None, subject: Some("review"), to: None, filename: None, has_attachment: None, unread: None, flagged: None, quick: All, category: None, snoozed_after: None, created_after: None, created_before: None, date_after_epoch: None, date_before_epoch: None, sort: CreatedDesc }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- views::mail_search::form::tests::advanced_round_trip_matches_parser_on_seeded_queries stdout ----
+
+thread 'views::mail_search::form::tests::advanced_round_trip_matches_parser_on_seeded_queries' (8036) panicked at crates\gpui-app\src\views\mail_search\form.rs:390:13:
+assertion `left == right` failed: "from:\" A B \" subject:report 中文 subject:report bad:field account:personal in:\"C:\\\\文件夹\" after:bad subject:report -C:\\草稿 \"主题: 正文\" is:flagged" → "from:\"A B\" subject:report 中文 \"主题: 正文\" account:personal in:C:\\\\文件夹 bad:field after:bad -C:\\草稿 is:starred"
+  left: AdvancedSearchQuery { text: "中文", phrases: ["主题: 正文"], ordered_terms: ["中文", "\"主题: 正文\""], exclude_terms: [], exclude_phrases: [], account_id: None, folder_id: None, account_names: ["personal"], folder_names: ["C:\\\\文件夹"], folder_display_scopes: [], diagnostics: [UnknownOperator("bad"), InvalidDate("after"), UnknownOperator("-C")], from: Some("A B"), exclude_from: None, subject: Some("report"), to: None, filename: None, has_attachment: None, unread: None, flagged: Some(true), quick: All, category: None, snoozed_after: None, created_after: None, created_before: None, date_after_epoch: None, date_before_epoch: None, sort: CreatedDesc }
+ right: AdvancedSearchQuery { text: "中文", phrases: ["主题: 正文"], ordered_terms: ["中文", "\"主题: 正文\""], exclude_terms: [], exclude_phrases: [], account_id: None, folder_id: None, account_names: ["personal"], folder_names: ["C:\\\\文件夹"], folder_display_scopes: [], diagnostics: [UnknownOperator("bad"), InvalidDate("after"), UnknownOperator("-C")], from: Some(" A B "), exclude_from: None, subject: Some("report"), to: None, filename: None, has_attachment: None, unread: None, flagged: Some(true), quick: All, category: None, snoozed_after: None, created_after: None, created_before: None, date_after_epoch: None, date_before_epoch: None, sort: CreatedDesc }
+
+
+failures:
+    views::mail_search::form::tests::advanced_round_trip_matches_parser_on_seeded_queries
+    views::mail_search::form::tests::advanced_round_trip_preserves_quoted_scopes_and_incomplete_tokens
+
+test result: FAILED. 1 passed; 2 failed; 0 ignored; 0 measured; 52 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `-p mailbox-gpui --lib`
+exit=101

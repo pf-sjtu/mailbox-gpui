@@ -1,0 +1,9 @@
+{
+  "verified_at_utc": "2026-12-04T13:17:13+00:00",
+  "repo_relative_path": "本地验收产物，未随仓库发布",
+  "sha256": "dcff43af8119cb82d11cb71b60335c2986c2b371b2699fba9eea4f53421d1895",
+  "size_bytes": 98529792,
+  "pe_machine": "0xAA64",
+  "debug_build": "cargo build -p mailbox-gpui --bin mailbox-app --features ui-harness --target-dir 本地验收产物，未随仓库发布",
+  "manifest": "manifest.json"
+}

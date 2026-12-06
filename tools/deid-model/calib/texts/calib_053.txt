@@ -1,0 +1,5 @@
+尊敬的李静：
+您的订单已发货，收件人李静，地址武汉市辖区荷风巷721号13栋923室，联系电话 15894607605。物流详情见 http://service.example.org/track/x3eocg49。
+感谢您注册北京晨曦数据服务有限公司会员，账号 noreply@notice.example.net，客服热线 15894607605，退订请点击 http://service.example.org/track/x3eocg49。
+此致
+敬礼

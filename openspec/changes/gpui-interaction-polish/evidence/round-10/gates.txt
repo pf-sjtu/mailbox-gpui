@@ -1,0 +1,75 @@
+2026-12-05T01:42:19.853877+08:00
+ARM64 Debug; PERL=MSYS2/clangarm64/bin/perl.exe CARGO_INCREMENTAL=0 CARGO_PROFILE_TEST_DEBUG=0
+测试资料使用临时 USERPROFILE，服务测试与截图使用内存凭据。
+
+2026-12-05T01:39:32.6022459+08:00 cargo fmt --all --check
+exit=0
+
+2026-12-05T01:39:43.0481685+08:00 cargo clippy --workspace --all-targets -- -D warnings
+    Blocking waiting for file lock on build directory
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 16.99s
+exit=0
+
+2026-12-05T01:40:00.7711111+08:00 cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.41s
+exit=0
+
+2026-12-05T01:40:12.6152897+08:00 cargo test --workspace --no-fail-fast
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_storage
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_sync
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_windows_events
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+targets=88 total passed=1423 failed=0 ignored=47
+test views::mail_search::form::parts::tests::round10_free_text_accepts_literal_words_and_quoted_phrases ... ok
+test views::mail_search::form::parts::tests::round10_free_text_cannot_change_other_search_conditions ... ok
+test larger_embedded_png_renders_within_the_inline_budget ... ok
+test system::search_positions::tests::round10_cached_mime_supplies_body_recipient_and_attachment_positions ... ok
+test exchange::exchange_failed_mime_repair_keeps_legacy_body_and_rejects_stale_publication ... ok
+test exchange::exchange_reader_repairs_cached_body_and_saves_attachments ... ok
+test search_ast::round9_ast_field_edits_keep_unread_filter_in_service ... ok
+test store::ews_recipient_repair::tests::preserves_index_and_retries_when_identity_changes ... ok
+test phrases::round10_exact_phrases_preserve_positions_in_search_count_and_pages ... ok
+test phrase_repair::round10_position_repair_resumes_without_losing_legacy_terms ... ok
+MSVC linker warnings: LNK4098, LNK4099, LNK4204
+exit=0
+
+2026-12-05T01:41:40.3323508+08:00 cargo test -p mailbox-gpui --lib --features ui-harness mail_search
+test views::mail_search::form::parts::tests::round10_free_text_accepts_literal_words_and_quoted_phrases ... ok
+test views::mail_search::form::parts::tests::round10_free_text_cannot_change_other_search_conditions ... ok
+test views::mail_search::form::parts::tests::round10_advanced_literal_words_match_mail_text ... ok
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 51 filtered out; finished in 1.23s
+exit=0
+
+2026-12-05T01:41:42.9498139+08:00 cargo test -p mailbox-storage --test search_index round10_measures_ -- --ignored --nocapture
+fixture=256 bodies, database_bytes=1179648 -> 1998848; fts_pages_bytes=Some(208896) -> Some(1019904)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 2.04s
+exit=0
+
+2026-12-05T01:41:45.7386133+08:00 openspec validate gpui-interaction-polish --strict
+Note: OpenSpec collects anonymous usage stats. Opt out: OPENSPEC_TELEMETRY=0 or openspec config set telemetry.enabled false
+Change 'gpui-interaction-polish' is valid
+exit=0
+
+python scripts/ui_loop.py capture --round 10 --scenarios search-advanced,search-advanced-dark,search-positions-incomplete
+warning: `mailbox-gpui` (bin "mailbox-app") generated 1 warning
+    Finished `dev` profile [unoptimized] target(s) in 35.32s
+.tmp\ui-loop\round-10\manifest.json
+exit=0

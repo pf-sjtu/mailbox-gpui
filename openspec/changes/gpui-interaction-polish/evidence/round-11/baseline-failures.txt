@@ -1,0 +1,49 @@
+2026-12-05T01:59:28.0856705+08:00
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+    Finished `test` profile [unoptimized] target(s) in 2.73s
+     Running tests\search_index\main.rs (target\debug\deps\search_index-28df350573968608.exe)
+
+running 4 tests
+test round11::round11_phrases_do_not_cross_attachment_elements ... FAILED
+test round11::round11_phrases_do_not_cross_recipient_elements ... FAILED
+test round11::round11_phrases_do_not_cross_search_columns ... ok
+test round11::round11_index_does_not_persist_fts_column_text ... FAILED
+
+failures:
+
+---- round11::round11_phrases_do_not_cross_attachment_elements stdout ----
+
+thread 'round11::round11_phrases_do_not_cross_attachment_elements' (36636) panicked at crates\storage\tests\search_index\round11.rs:42:9:
+assertion `left == right` failed: "pdf March"
+  left: 2
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- round11::round11_phrases_do_not_cross_recipient_elements stdout ----
+
+thread 'round11::round11_phrases_do_not_cross_recipient_elements' (9324) panicked at crates\storage\tests\search_index\round11.rs:42:9:
+assertion `left == right` failed: "team March"
+  left: 2
+ right: 1
+
+---- round11::round11_index_does_not_persist_fts_column_text stdout ----
+
+thread 'round11::round11_index_does_not_persist_fts_column_text' (34136) panicked at crates\storage\tests\search_index\round11.rs:57:5:
+assertion `left == right` failed: FTS 不保存索引列文本
+  left: Some("service retry \u{e002} \u{e000}service \u{e000}retry \u{e000}retry")
+ right: None
+
+
+failures:
+    round11::round11_index_does_not_persist_fts_column_text
+    round11::round11_phrases_do_not_cross_attachment_elements
+    round11::round11_phrases_do_not_cross_recipient_elements
+
+test result: FAILED. 1 passed; 3 failed; 0 ignored; 0 measured; 17 filtered out; finished in 1.35s
+
+error: test failed, to rerun pass `-p mailbox-storage --test search_index`
+
+第十轮独立 v53 探针原始反例（2026-12-05 01:53 +08:00 报告，.tmp/ui-polish-critic-r10-probe.log）
+query "\"pdf March\"": [21, 22], incomplete=false, positional=true
+query "documents -\"pdf March\"": [], incomplete=false, positional=true
+attachment boundary: expected positive [22], negative [21]; actual positive [21,22], negative []

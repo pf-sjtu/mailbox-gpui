@@ -1,0 +1,50 @@
+2026-12-05T00:28:34+08:00
+
+cargo fmt --all --check
+(无输出，退出码 0)
+
+cargo clippy --workspace --all-targets -- -D warnings
+Blocking waiting for file lock on build directory
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Checking mailbox-agent v0.1.0 (crates\agent-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 5m 31s
+
+cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+Blocking waiting for file lock on build directory
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 50s
+
+cargo test --workspace --no-fail-fast
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_sync
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_windows_events
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+{"targets": 88, "passed": 1411, "failed": 0, "ignored": 46, "linker_warnings": ["LNK4098", "LNK4099", "LNK4204"]}
+test views::mail_search::form::parts::tests::advanced_round_trip_preserves_quoted_scopes_and_incomplete_tokens ... ok
+test views::mail_search::form::parts::tests::advanced_round_trip_matches_parser_on_seeded_queries ... ok
+test folder::tests::confirmed_remote_folder_move_failure_restores_parent_and_imap_descendant_paths ... ok
+test folder::tests::imap_reparent_preserves_list_namespaces_and_rewrites_only_descendants ... ok
+test exchange::exchange_reader_repairs_cached_body_and_saves_attachments ... ok
+test messages::search_resolves_localized_and_disambiguated_folder_names ... ok
+test imap_transactions::failed_sibling_order_rolls_back_folder_move_and_outbox ... ok
+test imap_transactions::failed_imap_list_parent_restore_rolls_back_rows_and_evidence ... ok
+
+openspec validate gpui-interaction-polish --strict
+Note: OpenSpec collects anonymous usage stats. Opt out: OPENSPEC_TELEMETRY=0 or openspec config set telemetry.enabled false
+Change 'gpui-interaction-polish' is valid

@@ -1,0 +1,77 @@
+[red-folder]
+warning: `mailbox-service` (lib test) generated 1 warning
+    Finished `test` profile [unoptimized] target(s) in 36.96s
+     Running unittests src\lib.rs (target\debug\deps\mailbox_service-6dae61eb93af775e.exe)
+
+running 1 test
+test folder::tests::imap_reparent_preserves_list_namespaces_and_rewrites_only_descendants ... FAILED
+
+failures:
+
+---- folder::tests::imap_reparent_preserves_list_namespaces_and_rewrites_only_descendants stdout ----
+
+thread 'folder::tests::imap_reparent_preserves_list_namespaces_and_rewrites_only_descendants' (28488) panicked at crates\service\src\folder\tests.rs:418:9:
+assertion `left == right` failed
+  left: Some(d9d4a58a-ebc2-4a53-91fb-d9594dedc32f)
+ right: None
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    folder::tests::imap_reparent_preserves_list_namespaces_and_rewrites_only_descendants
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 459 filtered out; finished in 0.03s
+
+error: test failed, to rerun pass `-p mailbox-service --lib`
+
+[red-search-replay]
+
+failures:
+
+failures:
+    messages::search_filters_before_the_first_page_and_binds_the_cursor
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 62 filtered out; finished in 0.09s
+
+
+thread 'messages::search_filters_before_the_first_page_and_binds_the_cursor' (6304) panicked at crates\service\tests\service_flows\messages.rs:298:5:
+assertion `left == right` failed
+  left: 80
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    messages::search_filters_before_the_first_page_and_binds_the_cursor
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 62 filtered out; finished in 0.18s
+
+error: test failed, to rerun pass `-p mailbox-service --test service_flows`
+
+[red-form]
+warning: `mailbox-gpui` (lib test) generated 1 warning
+    Finished `test` profile [unoptimized] target(s) in 1m 02s
+     Running unittests src\lib.rs (target\debug\deps\mailbox_gpui-a6108bf722ba5e71.exe)
+
+running 1 test
+test views::mail_search::form::tests::advanced_round_trip_preserves_unrepresented_query_conditions ... FAILED
+
+failures:
+
+---- views::mail_search::form::tests::advanced_round_trip_preserves_unrepresented_query_conditions stdout ----
+
+thread 'views::mail_search::form::tests::advanced_round_trip_preserves_unrepresented_query_conditions' (19620) panicked at crates\gpui-app\src\views\mail_search\form.rs:356:13:
+assertion `left == right` failed: 12:30 subject:review
+  left: AdvancedSearchQuery { text: "12:30", phrases: [], ordered_terms: ["12:30"], exclude_terms: [], exclude_phrases: [], account_id: None, folder_id: None, account_names: [], folder_names: [], folder_display_scopes: [], diagnostics: [], from: None, exclude_from: None, subject: Some("review"), to: None, filename: None, has_attachment: None, unread: None, flagged: None, created_after: None, created_before: None, date_after_epoch: None, date_before_epoch: None, sort: CreatedDesc }
+ right: AdvancedSearchQuery { text: "", phrases: [], ordered_terms: [], exclude_terms: [], exclude_phrases: [], account_id: None, folder_id: None, account_names: [], folder_names: [], folder_display_scopes: [], diagnostics: [], from: None, exclude_from: None, subject: Some("review"), to: None, filename: None, has_attachment: None, unread: None, flagged: None, created_after: None, created_before: None, date_after_epoch: None, date_before_epoch: None, sort: CreatedDesc }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    views::mail_search::form::tests::advanced_round_trip_preserves_unrepresented_query_conditions
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 51 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p mailbox-gpui --lib`

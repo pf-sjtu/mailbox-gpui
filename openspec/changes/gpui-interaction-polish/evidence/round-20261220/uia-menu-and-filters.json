@@ -1,0 +1,55 @@
+{
+  "binary_sha256": "bfcf769103cbea0088d23c4e6ba2dab1822bd1802b3bb26fe61a46bb8f35ecb3",
+  "menu": [
+    {
+      "name": "重命名 · 系统文件夹不可修改",
+      "role": "MenuItem",
+      "enabled": false,
+      "patterns": []
+    },
+    {
+      "name": "删除 · 系统文件夹不可修改",
+      "role": "MenuItem",
+      "enabled": false,
+      "patterns": []
+    }
+  ],
+  "filters": [
+    {
+      "name": "未读",
+      "role": "RadioButton",
+      "enabled": true,
+      "selected": false,
+      "patterns": [
+        "SelectionItem"
+      ]
+    },
+    {
+      "name": "星标",
+      "role": "RadioButton",
+      "enabled": true,
+      "selected": false,
+      "patterns": [
+        "SelectionItem"
+      ]
+    },
+    {
+      "name": "有附件",
+      "role": "RadioButton",
+      "enabled": true,
+      "selected": false,
+      "patterns": [
+        "SelectionItem"
+      ]
+    },
+    {
+      "name": "稍后提醒",
+      "role": "RadioButton",
+      "enabled": true,
+      "selected": false,
+      "patterns": [
+        "SelectionItem"
+      ]
+    }
+  ]
+}

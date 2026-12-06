@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN" data-theme-mode="light" data-theme-palette="sand_graphite">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>长邮件阅读回归</title>
+</head>
+<body>
+  <div id="fixture"></div>
+  <script type="module">
+    import { createElement } from "react";
+    import { createRoot } from "react-dom/client";
+    import "/src/styles/tokens.css";
+    import "/src/styles/primitives.css";
+    import "/src/styles/app.css";
+    import { MailHtmlFrame } from "/src/components/MailHtmlFrame";
+    import { sanitizeMailHtml } from "/src/mailSecurity";
+
+    const image = '<img loading="lazy" alt="示例图片" src="https://mailbox-audit.test/delayed.svg">';
+    const text = '<span>Mailbox synthetic content with wrapping words and local layout.</span>'.repeat(32);
+    const body = image + Array.from({ length: 50 }, (_, i) =>
+      `<section><h3>Part ${i}</h3><p>${text}</p><p>Sample footer ${i}</p></section>`).join("");
+    const root = createRoot(document.getElementById("fixture"));
+    const allowRemoteImages = new URLSearchParams(location.search).has("allowed");
+    function render(html) {
+      const { document } = sanitizeMailHtml(html, { allowRemoteImages });
+      root.render(createElement("main", { className: "reader", style: { height: "100dvh" } },
+        createElement(MailHtmlFrame, { className: "mail-frame", title: "邮件正文", srcDoc: document })));
+    }
+    window.openShortFixture = () => render("<p>短邮件正文</p>");
+    window.openResponsiveFixture = () => render(`
+      <style>
+        .card { width: 100%; height: 700px; margin: auto; }
+        @media (min-height: 500px) { .card { width: 54%; height: 300px; } }
+      </style>
+      <section class="card">响应式邮件正文</section>
+    `);
+    window.forwardedKeys = [];
+    window.addEventListener("mailbox:iframe-shortcut", (event) => window.forwardedKeys.push(event.detail.key));
+    render(body);
+  </script>
+</body>
+</html>

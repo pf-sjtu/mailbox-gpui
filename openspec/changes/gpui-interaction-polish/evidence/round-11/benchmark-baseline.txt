@@ -1,0 +1,25 @@
+2026-12-05T02:01:06.9577207+08:00
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+    Finished `test` profile [unoptimized] target(s) in 2.28s
+     Running tests\search_index\main.rs (target\debug\deps\search_index-28df350573968608.exe)
+
+running 1 test
+corpus=360 bytes_total=313326 min=279 median=600 p90=1426 max=6443
+v53: db_bytes=4038656 fts_bytes=2883584 [("search_index_config", 4096), ("search_index_content", 1921024), ("search_index_data", 942080), ("search_index_docsize", 12288), ("search_index_idx", 4096)]
+v53 "project" count=126, first_us(p50,p95)=Some((2563, 3638)), next_us(p50,p95)=Some((2390, 3421))
+v53 "会议" count=126, first_us(p50,p95)=Some((3355, 4683)), next_us(p50,p95)=Some((3295, 4494))
+v53 "filename:review" count=90, first_us(p50,p95)=Some((1023, 1691)), next_us(p50,p95)=Some((946, 1698))
+v53 "project is:unread" count=126, first_us(p50,p95)=Some((2585, 3452)), next_us(p50,p95)=Some((2366, 3125))
+v53 "project sort:relevance" count=126, first_us(p50,p95)=Some((2591, 3431)), next_us(p50,p95)=Some((2387, 3178))
+v53 "\"The revised\"" count=54, first_us(p50,p95)=Some((2361, 3324)), next_us(p50,p95)=Some((2275, 3049))
+v53 "project -\"The revised\"" count=72, first_us(p50,p95)=Some((1853, 2565)), next_us(p50,p95)=Some((1755, 2818))
+v52: db_bytes=2920448 fts_bytes=1773568 [("search_index_config", 4096), ("search_index_content", 1036288), ("search_index_data", 716800), ("search_index_docsize", 12288), ("search_index_idx", 4096)]
+v52 "project" count=126, first_us(p50,p95)=Some((2012, 2690)), next_us(p50,p95)=Some((1901, 2496))
+v52 "会议" count=126, first_us(p50,p95)=Some((3058, 4759)), next_us(p50,p95)=Some((2986, 5207))
+v52 "filename:review" count=90, first_us(p50,p95)=Some((979, 1453)), next_us(p50,p95)=Some((924, 1446))
+v52 "project is:unread" count=126, first_us(p50,p95)=Some((2020, 3130)), next_us(p50,p95)=Some((1877, 2864))
+v52 "project sort:relevance" count=126, first_us(p50,p95)=Some((1965, 2703)), next_us(p50,p95)=Some((1833, 2989))
+test round11_corpus::round11_storage_and_latency_on_r10_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 9.85s
+

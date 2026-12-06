@@ -1,0 +1,118 @@
+2026-12-05T02:21:22.6139555+08:00
+ARM64 Debug | PERL=MSYS2/clangarm64/bin/perl.exe CARGO_INCREMENTAL=0 CARGO_PROFILE_TEST_DEBUG=0
+工作区测试使用隔离 USERPROFILE/APPDATA/LOCALAPPDATA，保留测试 feature 的内存凭据实现。
+host: aarch64-pc-windows-msvc
+2026-12-05T02:21:22.7557470+08:00 cargo fmt --all --check
+2026-12-05T02:21:27.0991703+08:00 exit=0
+
+2026-12-05T02:21:27.1014333+08:00 cargo clippy --workspace --all-targets -- -D warnings
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Checking mailbox-agent v0.1.0 (crates\agent-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 31.51s
+2026-12-05T02:21:59.1283092+08:00 exit=0
+
+2026-12-05T02:21:59.1305871+08:00 cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 29.67s
+2026-12-05T02:22:29.2386012+08:00 exit=0
+
+2026-12-05T02:22:29.2405436+08:00 cargo test --workspace --no-fail-fast
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: 10 targets failed:
+    `-p mailbox-service --lib`
+    `-p mailbox-storage --lib`
+    `-p mailbox-storage --test contacts`
+    `-p mailbox-storage --test deid`
+    `-p mailbox-storage --test folders`
+    `-p mailbox-storage --test imap_sync`
+    `-p mailbox-storage --test migration`
+    `-p mailbox-storage --test organization`
+    `-p mailbox-storage --test outbox`
+    `-p mailbox-storage --test temp_mail_attempts`
+targets=88 passed=1415 failed=14 ignored=47
+test ews_sync::tests::exchange_preview_backfills_current_empty_item_and_keeps_existing_body_index ... ok
+test system::search_positions::tests::round10_cached_mime_supplies_body_recipient_and_attachment_positions ... ok
+test store::ews_recipient_repair::tests::preserves_index_and_retries_when_identity_changes ... FAILED
+---- store::ews_recipient_repair::tests::preserves_index_and_retries_when_identity_changes stdout ----
+thread 'store::ews_recipient_repair::tests::preserves_index_and_retries_when_identity_changes' (12492) panicked at crates\storage\src\store\ews_recipient_repair.rs:287:9:
+    store::ews_recipient_repair::tests::preserves_index_and_retries_when_identity_changes
+test round11_corpus::round11_storage_and_latency_on_r10_corpus ... ignored, 隔离语料空间和延迟测量
+test round11::round11_phrases_do_not_cross_attachment_elements ... ok
+test round11::round11_index_does_not_persist_fts_column_text ... ok
+test round11::round11_phrases_do_not_cross_search_columns ... ok
+test round11::round11_phrases_do_not_cross_recipient_elements ... ok
+test round11::round11_migration_wraps_to_imported_rows_behind_cursor ... ok
+test round11::round11_v53_upgrade_resumes_and_keeps_legacy_keywords_without_false_phrases ... ok
+MSVC warning LNK4098, warning LNK4099, warning LNK4204
+2026-12-05T02:25:55.7852861+08:00 exit=101
+
+2026-12-05T02:25:55.7878885+08:00 openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid
+2026-12-05T02:25:56.8088187+08:00 exit=0
+
+
+首次全量失败断言（定向修正前）
+thread 'ews_sync::recipient_repair::tests::cached_headers_include_only_complete_visible_addresses' (28876) panicked at crates\service\src\ews_sync\recipient_repair.rs:273:9:
+assertion `left == right` failed
+  left: "Visible to@example.test\u{1e}cc@example.test"
+ right: "Visible to@example.test cc@example.test"
+thread 'store::ews_recipient_repair::tests::preserves_index_and_retries_when_identity_changes' (12492) panicked at crates\storage\src\store\ews_recipient_repair.rs:287:9:
+assertion `left == right` failed
+  left: "recovered \u{e002} \u{e003} \u{e000}recovered"
+ right: "recovered \u{e002} \u{e000}recovered"
+thread 'store::health::tests::health_check_reports_references_without_mutating_fts_or_blobs' (30300) panicked at crates\storage\src\store\health.rs:219:9:
+assertion `left == right` failed
+  left: 2
+ right: 1
+thread 'part2::v51_read_only_completion_and_v52_migration_handle_both_history_layouts' (5816) panicked at crates\storage\tests\contacts\part2.rs:55:48:
+called `Result::unwrap()` on an `Err` value: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'upgrade_from_v36_recreates_deid_tables' (30264) panicked at crates\storage\tests\deid.rs:104:46:
+storage reopens and migrates: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'saved_search_scope_survives_account_removal_and_reopen' (36272) panicked at crates\storage\tests\folders.rs:427:47:
+reopen or migrate: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'migrating_schema_47_preserves_imap_uid_and_leaves_unknown_size' (32404) panicked at crates\storage\tests\imap_sync.rs:93:43:
+migrate database: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'part2::upgrade_from_v38_adds_scheduled_last_error_and_blob_ref_indexes' (40284) panicked at crates\storage\tests\migration\part2.rs:346:46:
+reopen migrates v38 -> v39: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'part3::v50_migrates_only_proven_exchange_identity_and_keeps_cached_messages_readable' (40460) panicked at crates\storage\tests\migration\part3.rs:88:46:
+migrate from v49: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+
+---- part3::upgrade_from_v41_adds_v42_columns_indexes_triggers_and_cleans_search_orphans stdout ----
+thread 'part3::upgrade_from_v41_adds_v42_columns_indexes_triggers_and_cleans_search_orphans' (39620) panicked at crates\storage\tests\migration\part3.rs:179:46:
+reopen migrates v41 -> v42: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+
+
+thread 'migration_keeps_historical_thread_identity_for_new_envelopes' (40684) panicked at crates\storage\tests\organization.rs:210:43:
+migrate v46: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'part2::v44_migration_keeps_v43_send_attempts' (31368) panicked at crates\storage\tests\outbox\part2.rs:190:46:
+upgrade fixture: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'scheduled_claim::v50_sending_rows_and_ambiguous_legacy_failures_remain_protected' (34704) panicked at crates\storage\tests\outbox\scheduled_claim.rs:248:46:
+called `Result::unwrap()` on an `Err` value: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+
+
+thread 'concurrent_connections_only_grant_one_send_and_v45_upgrades' (33368) panicked at crates\storage\tests\temp_mail_attempts.rs:203:43:
+called `Result::unwrap()` on an `Err` value: Storage { code: "SQLITE_ERROR", message: "there is already another table or index with this name: search_index_legacy", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+

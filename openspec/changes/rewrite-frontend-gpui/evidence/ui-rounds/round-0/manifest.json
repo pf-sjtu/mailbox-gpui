@@ -1,0 +1,463 @@
+{
+  "round": 0,
+  "profile_before": {
+    ".": {
+      "mtime_ns": 1796274144306844000,
+      "size": 8192
+    },
+    "settings.json": {
+      "mtime_ns": 1796274122162192600,
+      "size": 5463
+    },
+    "native-ui.json": null,
+    "mailbox.sqlite": {
+      "mtime_ns": 1796274109096241600,
+      "size": 203137024
+    },
+    "mailbox.sqlite-wal": {
+      "mtime_ns": 1796274434438929800,
+      "size": 63217312
+    },
+    "mailbox.sqlite-shm": {
+      "mtime_ns": 1796274088596752700,
+      "size": 32768
+    }
+  },
+  "scenarios": [
+    {
+      "id": "inbox-light",
+      "width": 1440,
+      "height": 900,
+      "sha256": "2e345ac6f8bc8a9e53096462b0820ad70aad1c673088f32efaf806664e2608c3",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3240,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.263
+    },
+    {
+      "id": "inbox-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dcc0e1bb6266cfedb0195b200ac4473f023cd4f46c071ed7f974cbad6d526243",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3467,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.107
+    },
+    {
+      "id": "inbox-compact",
+      "width": 1440,
+      "height": 900,
+      "sha256": "63f779c7d16f486d125a1a1c6380eb45dfc91d48de204880fdd0ce17373d7bd1",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2095,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.072
+    },
+    {
+      "id": "reader-plain",
+      "width": 1440,
+      "height": 900,
+      "sha256": "aa5957cb92eaff40848c576d5d2b2b98cfe7a767e7546dbced4f4a8dc5475e33",
+      "error": null,
+      "notes": [
+        "采集模式保留 text/plain MIME 类型以覆盖原生引用折叠。常规服务路径当前会将纯文本合成 HTML。"
+      ],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3333,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.073
+    },
+    {
+      "id": "reader-remote-blocked",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1310afa28ff1d582a9953324dd27ef729c4f2eec734d56521eb59c64aa246630",
+      "error": null,
+      "notes": [
+        "当前阅读器显示完整的 AI 摘要卡片，尚无摘要折叠态。"
+      ],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3365,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.146
+    },
+    {
+      "id": "list-hover",
+      "width": 1440,
+      "height": 900,
+      "sha256": "5c562fa9a7b43b915ad0be2a05e5b2fb33e8b7ea4c9858e2d9cc054e709ebdcd",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2400,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.056
+    },
+    {
+      "id": "compose",
+      "width": 1440,
+      "height": 900,
+      "sha256": "de2c4723a7b73aa200786319c3560791cf1ab4ab399ba4374538ab4c88c0c467",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 1530,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.219
+    },
+    {
+      "id": "settings-accounts",
+      "width": 1440,
+      "height": 900,
+      "sha256": "2be0f31e4c7e5cbcf8c2cb6dd701d34232715f79830b689ddd61774c0488a0d0",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 1529,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.225
+    },
+    {
+      "id": "settings-appearance",
+      "width": 1440,
+      "height": 900,
+      "sha256": "28b0c8406ab889f1ae18123c451ddbe7f8c9a2804ad65bc40dae01bc14c6eb83",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 1260,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.049
+    },
+    {
+      "id": "workspace-ai",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c562400f45a64543e90615d263eb6914056bea973c61398ec4c7b1779eb5faa0",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 769,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.014
+    },
+    {
+      "id": "workspace-rules",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f9ea7d59b643e225ba90b51cc99c9a6a00316076aedfadb93137d2323cdcf177",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 1358,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.104
+    },
+    {
+      "id": "narrow",
+      "width": 820,
+      "height": 900,
+      "sha256": "aab1a0cab9d0a9cd0c0adf9ef6418b82055dd5d2837300da2e1e9c9f7f80e607",
+      "error": null,
+      "notes": [
+        "以低于现有 768 DIP 断点的逻辑宽度绘制，再统一到 820×900 px。"
+      ],
+      "window_logical_size": [
+        736,
+        808
+      ],
+      "source_size": [
+        1108,
+        1259
+      ],
+      "distinct_sampled_colors": 2120,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 3.973
+    },
+    {
+      "id": "en-US",
+      "width": 1440,
+      "height": 900,
+      "sha256": "871e32fbf1ba230aab8b75dc3161ee84457098b6eb7f4c75c75cec3963b31c5e",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3083,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.235
+    },
+    {
+      "id": "tooltip",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f795a43aa342c43ad1a3f83bf2fa0e8f72ee042e532e2db0f5840b3828c9816d",
+      "error": null,
+      "notes": [
+        "tooltip 尚未实现。阅读器工具栏仍使用文字按钮，本图悬停回复。"
+      ],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3251,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 5.004
+    },
+    {
+      "id": "resp-1024",
+      "width": 1024,
+      "height": 768,
+      "sha256": "162d40d72df6206202e10482ea4e80495a22dd28d9e8759f321b42eeebbb7bd5",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1024,
+        768
+      ],
+      "source_size": [
+        1540,
+        1199
+      ],
+      "distinct_sampled_colors": 2918,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.254
+    },
+    {
+      "id": "resp-1024-settings",
+      "width": 1024,
+      "height": 768,
+      "sha256": "c8dd56766985306e45bc921e03532767a672261021406144cae29f332a9a37f9",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1024,
+        768
+      ],
+      "source_size": [
+        1540,
+        1199
+      ],
+      "distinct_sampled_colors": 1326,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.031
+    },
+    {
+      "id": "resp-1280",
+      "width": 1280,
+      "height": 800,
+      "sha256": "89e17be47c912bf624aed41a22f9d9ed81ea829f9ec32fa4dc7c9a7dfd99e60d",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1280,
+        800
+      ],
+      "source_size": [
+        1924,
+        1247
+      ],
+      "distinct_sampled_colors": 2995,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.334
+    },
+    {
+      "id": "resp-1280-settings",
+      "width": 1280,
+      "height": 800,
+      "sha256": "8556f822aec0c0ad293832a3125656ca3ac7879bc9e7025e9adff27004084e1b",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1280,
+        800
+      ],
+      "source_size": [
+        1924,
+        1247
+      ],
+      "distinct_sampled_colors": 1422,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.904
+    },
+    {
+      "id": "resp-1920",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a0fe6a0da11c7974093a4897119a36549f465bc23f4ac2fd2700db0a0999ed68",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1920,
+        1080
+      ],
+      "source_size": [
+        2564,
+        1575
+      ],
+      "distinct_sampled_colors": 4081,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.433
+    },
+    {
+      "id": "resp-1920-settings",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "107b4fdef93e0fa65c8f0c8a15915cd0850e7c1cc532a94b3c00bb3699594437",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1920,
+        1080
+      ],
+      "source_size": [
+        2564,
+        1575
+      ],
+      "distinct_sampled_colors": 1800,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.205
+    },
+    {
+      "id": "resp-reader-narrow",
+      "width": 1100,
+      "height": 800,
+      "sha256": "967cbf7364ef871f0fa5c5d3dfc302d2a70e6260c9ea25935e7be0f81a615410",
+      "error": null,
+      "notes": [
+        "当前阅读器工具栏换行显示，尚无“更多 ⋯”收纳。"
+      ],
+      "window_logical_size": [
+        1100,
+        800
+      ],
+      "source_size": [
+        1654,
+        1247
+      ],
+      "distinct_sampled_colors": 3012,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "elapsed_seconds": 4.375
+    }
+  ],
+  "build_error": null,
+  "binary_sha256": "6021e97741425d4c13f427dfd03a92ee03c0bd31ef1c543c713b0e324607f7db",
+  "profile_after": {
+    ".": {
+      "mtime_ns": 1796274144306844000,
+      "size": 8192
+    },
+    "settings.json": {
+      "mtime_ns": 1796274122162192600,
+      "size": 5463
+    },
+    "native-ui.json": null,
+    "mailbox.sqlite": {
+      "mtime_ns": 1796274109096241600,
+      "size": 203137024
+    },
+    "mailbox.sqlite-wal": {
+      "mtime_ns": 1796274434438929800,
+      "size": 63217312
+    },
+    "mailbox.sqlite-shm": {
+      "mtime_ns": 1796274088596752700,
+      "size": 32768
+    }
+  },
+  "profile_unchanged": true
+}

@@ -1,0 +1,35 @@
+    Finished `test` profile [unoptimized] target(s) in 0.71s
+     Running tests\search_index\main.rs (target\debug\deps\search_index-266063547cbeace0.exe)
+
+running 1 test
+mixed N=720 bytes=474564 min=273 p50=305 p90=1346 max=3738
+v52 db_bytes=4653056 pages=1136 free_pages=0 wal_bytes=0 auto_vacuum=0
+migration batches=46 elapsed_ms=976 sampled_main_plus_wal_peak_bytes=11252368
+v54_before db_bytes=6926336 pages=1691 free_pages=535 wal_bytes=0 auto_vacuum=0
+reclaim_elapsed_ms=80 outcome=Reclaimed
+v54_after db_bytes=4739072 pages=1157 free_pages=0 wal_bytes=0 auto_vacuum=2
+v53 db_bytes=6782976 pages=1656 free_pages=0 wal_bytes=0 auto_vacuum=0
+migration batches=46 elapsed_ms=1069 sampled_main_plus_wal_peak_bytes=12092696
+v54_before db_bytes=7655424 pages=1869 free_pages=713 wal_bytes=0 auto_vacuum=0
+reclaim_elapsed_ms=85 outcome=Reclaimed
+v54_after db_bytes=4739072 pages=1157 free_pages=0 wal_bytes=0 auto_vacuum=2
+short N=720 bytes=164406 min=163 p50=270 p90=289 max=293
+v52 db_bytes=3112960 pages=760 free_pages=0 wal_bytes=0 auto_vacuum=0
+migration batches=46 elapsed_ms=551 sampled_main_plus_wal_peak_bytes=8495496
+v54_before db_bytes=4214784 pages=1029 free_pages=228 wal_bytes=0 auto_vacuum=0
+reclaim_elapsed_ms=61 outcome=Reclaimed
+v54_after db_bytes=3280896 pages=801 free_pages=0 wal_bytes=0 auto_vacuum=2
+
+thread 'round12_corpus::round12_reclaim_corpus' (32636) panicked at crates\storage\tests\search_index\round12_corpus.rs:246:5:
+v52=3112960, compacted=3280896
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test round12_corpus::round12_reclaim_corpus ... FAILED
+
+failures:
+
+failures:
+    round12_corpus::round12_reclaim_corpus
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 26 filtered out; finished in 13.86s
+
+error: test failed, to rerun pass `-p mailbox-storage --test search_index`

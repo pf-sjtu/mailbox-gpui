@@ -1,0 +1,22 @@
+cargo fmt --all --check
+exit 0
+
+cargo clippy --workspace --all-targets -- -D warnings
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Finished `dev` profile [unoptimized] target(s) in 22.76s
+
+cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized] target(s) in 7.59s
+
+cargo test --workspace --no-fail-fast
+
+   Doc-tests mailbox_windows_events
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid

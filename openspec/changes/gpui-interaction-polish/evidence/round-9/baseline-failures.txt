@@ -1,0 +1,40 @@
+2026-12-05T00:45:33.3470365+08:00
+CARGO_INCREMENTAL=0 CARGO_PROFILE_TEST_DEBUG=0 cargo test -p mailbox-gpui --lib --features ui-harness round9_edit
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+   Compiling mailbox-sync v0.1.0 (crates\sync)
+   Compiling mailbox-service v0.1.0 (crates\service)
+   Compiling mailbox-gpui v0.1.0 (crates\gpui-app)
+MSVC linker warnings: LNK4204 (full log: .tmp/round9-baseline-full.log)
+    Finished `test` profile [unoptimized] target(s) in 1m 20s
+     Running unittests src\lib.rs (target\debug\deps\mailbox_gpui-6b0388e6077e223e.exe)
+
+running 2 tests
+test views::mail_search::form::parts::tests::round9_edit_keeps_unread_and_unclosed_quote ... FAILED
+test views::mail_search::form::parts::tests::round9_edit_keeps_last_scope_without_delimiter_quotes ... FAILED
+
+failures:
+
+---- views::mail_search::form::parts::tests::round9_edit_keeps_unread_and_unclosed_quote stdout ----
+
+thread 'views::mail_search::form::parts::tests::round9_edit_keeps_unread_and_unclosed_quote' (34624) panicked at crates\gpui-app\src\views\mail_search\form\parts.rs:228:13:
+assertion `left == right` failed: subject:"broken is:unread from:"Alice Smith" tail" → from:bob subject:"broken is:unread tail"
+  left: None
+ right: Some(true)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- views::mail_search::form::parts::tests::round9_edit_keeps_last_scope_without_delimiter_quotes stdout ----
+
+thread 'views::mail_search::form::parts::tests::round9_edit_keeps_last_scope_without_delimiter_quotes' (38932) panicked at crates\gpui-app\src\views\mail_search\form\parts.rs:245:13:
+assertion `left == right` failed: in:Inbox in:"Sent Items" subject:review → in:"""Sent Items""" subject:review
+  left: ["\"Sent Items\""]
+ right: ["Sent Items"]
+
+
+failures:
+    views::mail_search::form::parts::tests::round9_edit_keeps_last_scope_without_delimiter_quotes
+    views::mail_search::form::parts::tests::round9_edit_keeps_unread_and_unclosed_quote
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 57 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p mailbox-gpui --lib`
+exit=101

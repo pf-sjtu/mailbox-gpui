@@ -1,0 +1,708 @@
+{
+  "round": 20261210,
+  "scenarios": [
+    {
+      "id": "drag-messages",
+      "width": 1440,
+      "height": 900,
+      "sha256": "72acefe12638ab0cf2c154a06a19910690d1d25435fec888edaaf45866bbc73e",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 21312,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2418,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.919
+    },
+    {
+      "id": "drag-messages-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "14b73b7f1ad2688f83a92bfb00074df93369ef3cf084d8b4027b7fa0fc0e4526",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 36256,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2438,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.483
+    },
+    {
+      "id": "drag-folder-deny",
+      "width": 1440,
+      "height": 900,
+      "sha256": "773177a15878a44ea5ef5efa61fef91e84c194f7ee9c44f22a8467662a8e6849",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 13164,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2389,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.396
+    },
+    {
+      "id": "drag-folder-deny-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a912572c8d3d240ac0dedf76088786a4c64013ff4dd750f548a95dc7ba4d9d2f",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 16364,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2454,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.42
+    },
+    {
+      "id": "drag-messages-commit",
+      "width": 1440,
+      "height": 900,
+      "sha256": "38c4e5eddf01bac212b4d130820b3ea84a549ff26a9297f02d528383e1602d6c",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 32452,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2323,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.483
+    },
+    {
+      "id": "quick-filters-narrow",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1e641fcff332d596565c13cc4e1ab8444acef991d2a3312ff1f39b4804f37519",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 6300,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2345,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.232
+    },
+    {
+      "id": "quick-filters-narrow-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "9d1af3f95eec0cfb0c48b145c0916ae76d8010e8ecfb2874b1cecaeb9041c01e",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 24756,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2371,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.333
+    },
+    {
+      "id": "quick-filters-480",
+      "width": 480,
+      "height": 420,
+      "sha256": "c111fbfbdf6453f95c2d72b7143fd7f5210e627ffde915ac461369bde4b5a4bb",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        480,
+        420
+      ],
+      "target_pid": 11480,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        724,
+        677
+      ],
+      "distinct_sampled_colors": 462,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.194
+    },
+    {
+      "id": "quick-filters-480-dark",
+      "width": 480,
+      "height": 420,
+      "sha256": "b338a82f0c74c69a9fbf798eb6084ccec476e0837944b6f3096d5e65f0ec3c7d",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        480,
+        420
+      ],
+      "target_pid": 31140,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        724,
+        677
+      ],
+      "distinct_sampled_colors": 368,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.377
+    },
+    {
+      "id": "quick-filters-1024",
+      "width": 1024,
+      "height": 768,
+      "sha256": "06970bc346b18c332abbf21a3bd6b435cd3991b628ef7369ddc90901ccfc7bd6",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1024,
+        768
+      ],
+      "target_pid": 36316,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        1540,
+        1199
+      ],
+      "distinct_sampled_colors": 2032,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.389
+    },
+    {
+      "id": "quick-filters-1024-dark",
+      "width": 1024,
+      "height": 768,
+      "sha256": "479191ce649d0b126bceac04497afcbe38ce342e5aeeea6915767e17a9b1a5ef",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1024,
+        768
+      ],
+      "target_pid": 30392,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        1540,
+        1199
+      ],
+      "distinct_sampled_colors": 2049,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.845
+    },
+    {
+      "id": "quick-filters-1440",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a753eec08b49c80dfdab37566fd47bcb2c8c350391d223dfd00244ee5d634ec0",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 35116,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2369,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.826
+    },
+    {
+      "id": "quick-filters-1440-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "6c3077b5380f4bc6adbc907e3aee0faf9071bf8a1ca62a506d6f45ca2e1d770c",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 34160,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2430,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.489
+    },
+    {
+      "id": "list-empty-snippet",
+      "width": 1440,
+      "height": 900,
+      "sha256": "4dfae576b26c76dfacf21f3ea06240493666ce982faac6790c5b55e49014c022",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 36064,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 1994,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 11.227
+    },
+    {
+      "id": "list-empty-snippet-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "cad3e9d460fa4ab8268acd8e92e3c4977bc5bd5ac6382b1a78684f1102bfaefd",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 26508,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2001,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.159
+    },
+    {
+      "id": "menu-row",
+      "width": 1440,
+      "height": 900,
+      "sha256": "cdcc8f858c51e5192b6d24969501647be9fb250bec948455666b6f04b68a914f",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 21556,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2370,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.111
+    },
+    {
+      "id": "menu-row-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f0da6d901d6ee67e872ed52732b1d04700b554b2579ca703fad01a71ad8037bb",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 28768,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2386,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 17.277
+    },
+    {
+      "id": "menu-row-multi",
+      "width": 1440,
+      "height": 900,
+      "sha256": "9d35acf9cfd5b04aa7771b37f7f13625e58b1d3c10819df3a62fa18a749a1f3c",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 12032,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2392,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 18.137
+    },
+    {
+      "id": "menu-row-multi-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "51d2fe85f045eee286ce82f9660dbc92fc4b08289f3649188c810ec0423098b0",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 32268,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2337,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 12.346
+    },
+    {
+      "id": "menu-folder",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d6ae77448566e414e5662e71fec0f7329bbfacfbaac95d6869db77f88e826239",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 31884,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2460,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.26
+    },
+    {
+      "id": "menu-folder-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1be956a063abdbe3ec4bd2975799bcfa1afbafec3c45b0d11913eb987953c94b",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 3412,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2465,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 5.352
+    },
+    {
+      "id": "menu-reader",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ce4a4103c10c2f6655fcaaf09124dec9fc0988f95303b6585e399088b86a1648",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 30108,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 3,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3373,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.64
+    },
+    {
+      "id": "menu-reader-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b4174a7fa366b40a74e03b306f9db5900d204436588ba29095b07c5ccbb17202",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 36072,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 3,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3491,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.721
+    },
+    {
+      "id": "reader-selection",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b02b44000689489c840bd8c68545f3fa95593feaddedd14f9b5664208d2f0173",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 29924,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 3,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3263,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.548
+    },
+    {
+      "id": "reader-selection-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8b035a2ac3c9d8fe6a4cb91b2d2f30ae69b1f8e407e877c521487265b2a985ff",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 8684,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 3,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 3441,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.514
+    }
+  ],
+  "build_error": null,
+  "binary_sha256": "2c4892c8bd8626646e8bc19e826e333ec281ca8f28f539e899bc63e5e2c950d3",
+  "native_credential_imports": []
+}

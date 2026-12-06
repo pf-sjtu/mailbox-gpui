@@ -1,0 +1,14 @@
+2026-12-05T03:25:34.3439197+08:00
+最终 cargo test --workspace --no-fail-fast 中的第十二轮运行结果
+test store::database_space::tests::round12_db_service_defers_while_sync_writer_is_active ... ok
+test store::database_space::tests::round12_early_v54_completed_upgrade_is_recovered ... ok
+test store::database_space::tests::round12_defers_for_sqlite_writer_and_reader_then_keeps_existing_full_mode ... ok
+test store::database_space::tests::round12_external_mapping_retries_physical_checkpoint_without_another_vacuum ... ok
+test store::database_space::tests::round12_insufficient_space_defers_then_reclaims_and_enables_incremental ... ok
+test store::database_space::tests::round12_new_foreground_read_interrupts_an_inflight_vacuum ... ok
+test store::database_space::tests::round12_interrupted_vacuum_keeps_original_and_retries ... ok
+test store::database_space::tests::round12_reclaims_physical_file_with_idle_mapped_db_workers ... ok
+test store::database_space::tests::round12_encrypted_database_compacts_and_reopens_with_cipher_intact ... ok
+test round12::round12_readonly_search_retains_both_hits_when_one_payload_is_corrupt ... ok
+test round12::round12_search_worker_queues_damage_for_rebuild_without_losing_unknown_keywords ... ok
+test round12::round12_last_migration_batch_registers_space_reclamation ... ok

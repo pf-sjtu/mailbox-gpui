@@ -1,0 +1,33 @@
+2026-12-05T02:32:44.3777010+08:00
+   Compiling zstd-sys v2.1.0+zstd.1.5.7
+   Compiling zstd-safe v7.3.0
+   Compiling zstd v0.13.3
+   Compiling include-flate-compress v0.3.4
+   Compiling include-flate-codegen v0.3.4
+   Compiling include-flate v0.3.4
+   Compiling jieba-rs v0.10.4
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+    Finished `test` profile [unoptimized] target(s) in 21.05s
+     Running tests\search_index\main.rs (target\debug\deps\search_index-b60cbb461940db93.exe)
+
+running 1 test
+corpus=360 bytes_total=313326 min=279 median=600 p90=1426 max=6443
+v54: db_bytes=2789376 fts_bytes=983040 [("search_index_config", 4096), ("search_index_data", 942080), ("search_index_docsize", 12288), ("search_index_idx", 4096), ("search_index_legacy_config", 4096), ("search_index_legacy_content", 4096), ("search_index_legacy_data", 4096), ("search_index_legacy_docsize", 4096), ("search_index_legacy_idx", 4096)]
+v54 "project" count=126, first_us(p50,p95)=Some((2550, 3273)), next_us(p50,p95)=Some((2351, 3085))
+v54 "会议" count=126, first_us(p50,p95)=Some((2667, 4707)), next_us(p50,p95)=Some((2626, 5177))
+v54 "filename:review" count=90, first_us(p50,p95)=Some((884, 1295)), next_us(p50,p95)=Some((811, 1177))
+v54 "project is:unread" count=126, first_us(p50,p95)=Some((2436, 3168)), next_us(p50,p95)=Some((2231, 3086))
+v54 "project sort:relevance" count=126, first_us(p50,p95)=Some((2381, 3286)), next_us(p50,p95)=Some((2193, 2938))
+v54 "\"The revised\"" count=54, first_us(p50,p95)=Some((2407, 3102)), next_us(p50,p95)=Some((2325, 2920))
+v54 "project -\"The revised\"" count=72, first_us(p50,p95)=Some((1970, 2479)), next_us(p50,p95)=Some((1862, 2448))
+legacy_v53_same_binary: db_bytes=4034560 fts_bytes=2879488 [("search_index_config", 4096), ("search_index_content", 1921024), ("search_index_data", 937984), ("search_index_docsize", 12288), ("search_index_idx", 4096)]
+legacy_v53_same_binary "project" count=126, first_us(p50,p95)=Some((2308, 2867)), next_us(p50,p95)=Some((2103, 2721))
+legacy_v53_same_binary "会议" count=126, first_us(p50,p95)=Some((2395, 3844)), next_us(p50,p95)=Some((2287, 3464))
+legacy_v53_same_binary "\"The revised\"" count=54, first_us(p50,p95)=Some((2172, 3399)), next_us(p50,p95)=Some((2077, 3058))
+upgrade_v54 raw_db_bytes=4481024 reusable_bytes=1617920 wal_sample_peak_bytes=4330152 batch_write_us(p50,p95,max)=(17783,31109,35147)
+upgrade_v54_compacted: db_bytes=2789376 fts_bytes=983040 [("search_index_config", 4096), ("search_index_data", 942080), ("search_index_docsize", 12288), ("search_index_idx", 4096), ("search_index_legacy_config", 4096), ("search_index_legacy_content", 4096), ("search_index_legacy_data", 4096), ("search_index_legacy_docsize", 4096), ("search_index_legacy_idx", 4096)]
+test round11_corpus::round11_storage_and_latency_on_r10_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 9.45s
+
+exit=0

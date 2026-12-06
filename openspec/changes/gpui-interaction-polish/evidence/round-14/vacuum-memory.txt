@@ -1,0 +1,63 @@
+2026-12-05T04:10:57+08:00 ARM64 Debug
+trial=1
+plain
+READY before_bytes=101715968 auto_vacuum=0 free_pages=4915 start_private_commit=2109440
+DONE total_ms=1349 vacuum_ms=1317 peak_commit=21577728 return_private_commit=18354176 peak_working_set=128602112
+CHECK after_bytes=81641472 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=n/a
+CREATE markers=2 events=["db\\.mailbox-vacuum-H29YKg", "db\\.mailbox-vacuum-H29YKg\\scratch-0.sqlite"] leftovers=[]
+cipher
+READY before_bytes=101724160 auto_vacuum=0 free_pages=4915 start_private_commit=2166784
+DONE total_ms=3433 vacuum_ms=3402 peak_commit=106643456 return_private_commit=106643456 peak_working_set=116113408
+CHECK after_bytes=81645568 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=[] leftovers=[]
+cache-2048
+READY before_bytes=101724160 auto_vacuum=0 free_pages=4915 start_private_commit=2150400
+DONE total_ms=3832 vacuum_ms=3580 cache_kib=2048 peak_commit=99745792 return_private_commit=99745792 peak_working_set=109076480
+CHECK after_bytes=81645568 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=["db\\probe.sqlite-wal", "db\\probe.sqlite-shm"] leftovers=[]
+cache-512
+READY before_bytes=101724160 auto_vacuum=0 free_pages=4915 start_private_commit=2146304
+DONE total_ms=3820 vacuum_ms=3574 cache_kib=512 peak_commit=97894400 return_private_commit=97894400 peak_working_set=107229184
+CHECK after_bytes=81645568 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=["db\\probe.sqlite-wal", "db\\probe.sqlite-shm"] leftovers=[]
+none
+READY before_bytes=101724160 auto_vacuum=0 free_pages=4915 start_private_commit=2162688
+DONE total_ms=0 rounds=0 peak_commit=2166784 return_private_commit=2166784 peak_working_set=11522048
+CHECK after_bytes=101724160 auto_vacuum=0 free_pages=4915 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=[] leftovers=[]
+incremental
+READY before_bytes=101851136 auto_vacuum=2 free_pages=4915 start_private_commit=2191360
+DONE total_ms=2679 rounds=20 peak_commit=21442560 return_private_commit=21438464 peak_working_set=30789632
+CHECK after_bytes=81694720 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=[] leftovers=[]
+trial=2
+plain
+READY before_bytes=101715968 auto_vacuum=0 free_pages=4915 start_private_commit=2101248
+DONE total_ms=1138 vacuum_ms=1111 peak_commit=21561344 return_private_commit=13316096 peak_working_set=128638976
+CHECK after_bytes=81641472 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=n/a
+CREATE markers=2 events=["db\\.mailbox-vacuum-rEbX7J", "db\\.mailbox-vacuum-rEbX7J\\scratch-0.sqlite"] leftovers=[]
+cipher
+READY before_bytes=101724160 auto_vacuum=0 free_pages=4915 start_private_commit=2179072
+DONE total_ms=3411 vacuum_ms=3378 peak_commit=106643456 return_private_commit=106643456 peak_working_set=116105216
+CHECK after_bytes=81645568 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=[] leftovers=[]
+cache-2048
+READY before_bytes=101724160 auto_vacuum=0 free_pages=4915 start_private_commit=2150400
+DONE total_ms=3607 vacuum_ms=3373 cache_kib=2048 peak_commit=99725312 return_private_commit=99725312 peak_working_set=109051904
+CHECK after_bytes=81645568 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=["db\\probe.sqlite-wal", "db\\probe.sqlite-shm"] leftovers=[]
+cache-512
+READY before_bytes=101724160 auto_vacuum=0 free_pages=4915 start_private_commit=2138112
+DONE total_ms=3576 vacuum_ms=3347 cache_kib=512 peak_commit=97882112 return_private_commit=97882112 peak_working_set=107212800
+CHECK after_bytes=81645568 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=["db\\probe.sqlite-wal", "db\\probe.sqlite-shm"] leftovers=[]
+none
+READY before_bytes=101724160 auto_vacuum=0 free_pages=4915 start_private_commit=2162688
+DONE total_ms=0 rounds=0 peak_commit=2166784 return_private_commit=2166784 peak_working_set=11513856
+CHECK after_bytes=101724160 auto_vacuum=0 free_pages=4915 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=[] leftovers=[]
+incremental
+READY before_bytes=101851136 auto_vacuum=2 free_pages=4915 start_private_commit=2170880
+DONE total_ms=956 rounds=20 peak_commit=21434368 return_private_commit=21434368 peak_working_set=30785536
+CHECK after_bytes=81694720 auto_vacuum=2 free_pages=0 wal_bytes=0 rows=19661 integrity=ok cipher_integrity=ok (zero errors)
+CREATE markers=2 events=[] leftovers=[]

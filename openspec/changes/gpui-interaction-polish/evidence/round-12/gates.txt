@@ -1,0 +1,46 @@
+2026-12-05T03:20:26.8932680+08:00
+ARM64 Debug | PERL=MSYS2/clangarm64/bin/perl.exe CARGO_INCREMENTAL=0 CARGO_PROFILE_TEST_DEBUG=0
+隔离 USERPROFILE/APPDATA/LOCALAPPDATA，工作区测试统一启用 test-secret-store 内存凭据。
+
+2026-12-05T03:20:26.9217366+08:00 cargo fmt --all --check
+2026-12-05T03:20:33.1773167+08:00 exit=0
+
+2026-12-05T03:20:33.1827216+08:00 cargo clippy --workspace --all-targets -- -D warnings
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Checking mailbox-agent v0.1.0 (crates\agent-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 59.40s
+2026-12-05T03:21:33.1615035+08:00 exit=0
+
+2026-12-05T03:21:33.1627260+08:00 cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 36.70s
+2026-12-05T03:22:10.2886972+08:00 exit=0
+
+2026-12-05T03:22:10.2897698+08:00 cargo test --workspace --no-fail-fast
+汇总 1441 passed, 0 failed, 48 ignored, 88 targets
+MSVC linker diagnostics: LNK4098, LNK4099, LNK4204
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_sync
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_windows_events
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+2026-12-05T03:25:33.6329110+08:00 exit=0
+
+2026-12-05T03:25:33.6340339+08:00 openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid
+2026-12-05T03:25:34.3353292+08:00 exit=0

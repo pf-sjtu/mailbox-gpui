@@ -1,0 +1,55 @@
+2026-12-05T04:13:21.3474526+08:00
+ARM64 Debug | PERL=MSYS2/clangarm64/bin/perl.exe CARGO_INCREMENTAL=0 CARGO_PROFILE_TEST_DEBUG=0
+使用隔离 USERPROFILE/APPDATA/LOCALAPPDATA/TEMP。工作区测试由 mailbox-service 的 dev-dependency 统一启用 test-secret-store。
+host: aarch64-pc-windows-msvc
+2026-12-05T04:13:21.6432749+08:00 cargo fmt --all --check
+2026-12-05T04:13:26.1585747+08:00 exit=0
+
+2026-12-05T04:13:26.1619496+08:00 cargo clippy --workspace --all-targets -- -D warnings
+    Checking mailbox-sqlite-vacuum v0.1.0 (crates\sqlite-vacuum)
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Checking mailbox-agent v0.1.0 (crates\agent-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 31.17s
+2026-12-05T04:13:57.8598994+08:00 exit=0
+
+2026-12-05T04:13:57.8617147+08:00 cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 30.09s
+2026-12-05T04:14:28.3695433+08:00 exit=0
+
+2026-12-05T04:14:28.3718662+08:00 cargo test --workspace --no-fail-fast
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_sync
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_windows_events
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+targets=90 passed=1444 failed=0 ignored=48
+test store::database_space::disk_tests::round14_unkeyed_vacuum_uses_scoped_file_storage ... ok
+test store::database_space::tests::round12_external_mapping_retries_physical_checkpoint_without_another_vacuum ... ok
+test store::database_space::tests::round12_interrupted_vacuum_keeps_original_and_retries ... ok
+test store::database_space::tests::round12_encrypted_database_compacts_and_reopens_with_cipher_intact ... ok
+test store::database_space::disk_tests::round14_keyed_vacuum_uses_memory_without_a_scratch_directory ... ok
+test round13::round13_failed_damage_repair_yields_to_other_candidates_then_retries ... ok
+MSVC warning LNK4098, warning LNK4099, warning LNK4204
+2026-12-05T04:17:56.4813853+08:00 exit=0
+
+2026-12-05T04:17:56.4838932+08:00 openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid
+2026-12-05T04:17:57.1903502+08:00 exit=0
+

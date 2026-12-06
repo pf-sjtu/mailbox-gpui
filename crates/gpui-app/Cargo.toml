@@ -1,0 +1,47 @@
+[package]
+name = "mailbox-gpui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mailbox-app"
+path = "src/main.rs"
+
+[dependencies]
+ammonia.workspace = true
+chrono.workspace = true
+gpui-kit.workspace = true
+html5ever.workspace = true
+image = { version = "0.25", default-features = false, features = ["png"] }
+mailbox-service.workspace = true
+mailbox-core.workspace = true
+muda.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tray-icon.workspace = true
+url.workspace = true
+uuid.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+mailbox-windows-events.workspace = true
+raw-window-handle = "0.6"
+
+[target.'cfg(windows)'.build-dependencies]
+embed-resource = "3"
+
+[dev-dependencies]
+base64.workspace = true
+
+[features]
+default = ["sqlcipher"]
+sqlcipher = ["mailbox-service/sqlcipher"]
+debug-console = ["mailbox-service/debug-console"]
+ui-harness = ["mailbox-service/ui-harness"]
+
+[lints]
+workspace = true
+
+

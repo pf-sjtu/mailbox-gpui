@@ -1,0 +1,125 @@
+{
+  "round": 11,
+  "scenarios": [
+    {
+      "id": "search-positions-incomplete",
+      "width": 820,
+      "height": 900,
+      "sha256": "ef81fc29d4bb955404147cb7f3a74fb16596caf1a48611c7db0c522ac5126d61",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        820,
+        900
+      ],
+      "target_pid": 10760,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "window_geometry": {
+        "dpi": 144,
+        "client_px": [
+          1230,
+          1350
+        ],
+        "client_dip": [
+          820.0,
+          900.0
+        ]
+      },
+      "source_size": [
+        1230,
+        1350
+      ],
+      "distinct_sampled_colors": 484,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT | PW_CLIENTONLY)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 5.047
+    },
+    {
+      "id": "search-advanced",
+      "width": 820,
+      "height": 900,
+      "sha256": "168b3157031f0ed81f2f60fc3032f8dd91940490cbc2e4f64e93b496d56cbef2",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        820,
+        900
+      ],
+      "target_pid": 37368,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "window_geometry": {
+        "dpi": 144,
+        "client_px": [
+          1230,
+          1350
+        ],
+        "client_dip": [
+          820.0,
+          900.0
+        ]
+      },
+      "source_size": [
+        1230,
+        1350
+      ],
+      "distinct_sampled_colors": 1900,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT | PW_CLIENTONLY)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.009
+    },
+    {
+      "id": "search-advanced-dark",
+      "width": 820,
+      "height": 900,
+      "sha256": "21153790298be40ab0bae25435af7221dedf1e99baaf1a594b71b55a0b073798",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        820,
+        900
+      ],
+      "target_pid": 38216,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "window_geometry": {
+        "dpi": 144,
+        "client_px": [
+          1230,
+          1350
+        ],
+        "client_dip": [
+          820.0,
+          900.0
+        ]
+      },
+      "source_size": [
+        1230,
+        1350
+      ],
+      "distinct_sampled_colors": 1854,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT | PW_CLIENTONLY)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.334
+    }
+  ],
+  "build_error": null,
+  "binary_sha256": "2c9b1a0cc856c4d78fc8352421e6b3a4271a63b8b1767399a67f0f679667b071",
+  "native_credential_imports": []
+}

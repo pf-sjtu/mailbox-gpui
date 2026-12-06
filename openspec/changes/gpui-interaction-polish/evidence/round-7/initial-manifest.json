@@ -1,0 +1,404 @@
+{
+  "round": 702,
+  "scenarios": [
+    {
+      "id": "search-advanced",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a1fddfec2ea9a8a029f15abc07a880b820f97c4478c73405b458f33544555290",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 40520,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2353,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.267
+    },
+    {
+      "id": "search-advanced-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "825aa540a87a9c91e0c782471991554fc47669f9a9131954bc44fae7ad675456",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 33112,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2225,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.393
+    },
+    {
+      "id": "search-sorted",
+      "width": 1440,
+      "height": 900,
+      "sha256": "210d637eec7a7822972f0da1139cdfaf85cc175e134c5fa4f529c3cb7fe36c32",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 35560,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2287,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.683
+    },
+    {
+      "id": "search-sorted-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0541825c0caafdfe2c37c40d621b18a23544ba9b8baa3857bdc7b9d4e9624918",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 23804,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2371,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.455
+    },
+    {
+      "id": "sort-menu",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "sort-menu 未到达预期交互状态",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 33476,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR sort-menu 未到达预期交互状态"
+      ],
+      "elapsed_seconds": 9.169
+    },
+    {
+      "id": "sort-menu-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "sort-menu-dark 未到达预期交互状态",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 13208,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR sort-menu-dark 未到达预期交互状态"
+      ],
+      "elapsed_seconds": 11.983
+    },
+    {
+      "id": "move-four-batches",
+      "width": 480,
+      "height": 700,
+      "sha256": "bce40d99ca03b15b84c749c53d986d11e5fabf4194b90f4de7956f646011c396",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        480,
+        700
+      ],
+      "target_pid": 2956,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        724,
+        1097
+      ],
+      "distinct_sampled_colors": 1326,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.779
+    },
+    {
+      "id": "move-four-batches-dark",
+      "width": 480,
+      "height": 700,
+      "sha256": "cf81310087b5dc13f0fc80c0ca6b396e67bd6be8893ef67b48c1a154880b866b",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        480,
+        700
+      ],
+      "target_pid": 34428,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        724,
+        1097
+      ],
+      "distinct_sampled_colors": 1389,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.317
+    },
+    {
+      "id": "dot-hierarchy",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 38792,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id"
+      ],
+      "elapsed_seconds": 1.244
+    },
+    {
+      "id": "dot-hierarchy-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 29248,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id"
+      ],
+      "elapsed_seconds": 0.682
+    },
+    {
+      "id": "search-filtered",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "search-filtered 未加载预期视图，账户 5，邮件 80，编辑器 false，列表错误 None",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 35640,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR search-filtered 未加载预期视图，账户 5，邮件 80，编辑器 false，列表错误 None"
+      ],
+      "elapsed_seconds": 20.308
+    },
+    {
+      "id": "search-filtered-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "search-filtered-dark 未加载预期视图，账户 5，邮件 80，编辑器 false，列表错误 None",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 27064,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR search-filtered-dark 未加载预期视图，账户 5，邮件 80，编辑器 false，列表错误 None"
+      ],
+      "elapsed_seconds": 19.502
+    },
+    {
+      "id": "search-legacy-sort",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "search-legacy-sort 未加载预期视图，账户 5，邮件 80，编辑器 false，列表错误 None",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 21180,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR search-legacy-sort 未加载预期视图，账户 5，邮件 80，编辑器 false，列表错误 None"
+      ],
+      "elapsed_seconds": 28.443
+    },
+    {
+      "id": "search-legacy-sort-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "search-legacy-sort-dark 未加载预期视图，账户 5，邮件 80，编辑器 false，列表错误 None",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 24804,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR search-legacy-sort-dark 未加载预期视图，账户 5，邮件 80，编辑器 false，列表错误 None"
+      ],
+      "elapsed_seconds": 23.907
+    },
+    {
+      "id": "drag-hierarchy-missing",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 31808,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id"
+      ],
+      "elapsed_seconds": 0.489
+    },
+    {
+      "id": "drag-hierarchy-missing-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 22284,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id"
+      ],
+      "elapsed_seconds": 0.556
+    },
+    {
+      "id": "drag-hierarchy-mismatch",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 16012,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id"
+      ],
+      "elapsed_seconds": 0.59
+    },
+    {
+      "id": "drag-hierarchy-mismatch-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": null,
+      "error": "storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id",
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 27564,
+      "target_exited": true,
+      "profile_removed": true,
+      "diagnostics": [
+        "UI_ERROR storage error SQLITE_ERROR: UNIQUE constraint failed: folders.id"
+      ],
+      "elapsed_seconds": 0.497
+    }
+  ],
+  "build_error": null,
+  "binary_sha256": "6f47ff76c5d4805163e6b0ae90bc56abeaa7dbea2c2596ee8d900d021cdc81c7",
+  "native_credential_imports": []
+}

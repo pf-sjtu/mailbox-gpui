@@ -1,0 +1,3 @@
+# 历史变更以提案和任务回执记录。
+schema: spec-driven
+skip_specs: true

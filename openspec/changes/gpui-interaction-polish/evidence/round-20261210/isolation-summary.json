@@ -1,0 +1,16 @@
+{
+  "verified_at": "2026-12-04 09:27 UTC",
+  "pe_machine": "0xaa64",
+  "capture_bytes": 97674752,
+  "sha256": "2c4892c8bd8626646e8bc19e826e333ec281ca8f28f539e899bc63e5e2c950d3",
+  "png_sha256_verified": 25,
+  "credential_backend": "memory",
+  "native_credential_imports": [],
+  "network_denied": 25,
+  "profile_removed": 25,
+  "target_exited": 25,
+  "input_desktop_before": "Default",
+  "input_desktop_after": "Default",
+  "private_desktop_closed": true,
+  "foreground_changes": 19
+}

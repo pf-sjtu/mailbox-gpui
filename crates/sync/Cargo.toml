@@ -1,0 +1,26 @@
+[package]
+name = "mailbox-sync"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+mailbox-backends.workspace = true
+mailbox-core.workspace = true
+mailbox-storage.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+tokio.workspace = true
+
+[features]
+# 仅供沙箱集成测试:让 backends 的 TLS 接受 GreenMail 自签证书。默认关闭,绝不进生产。
+insecure-tls-sandbox = ["mailbox-backends/insecure-tls-sandbox"]
+
+[lints]
+workspace = true

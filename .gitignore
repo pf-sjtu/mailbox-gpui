@@ -1,0 +1,74 @@
+# —— Rust ——
+/target
+**/*.rs.bk
+Cargo.lock.orig
+
+# —— 环境与密钥（仅提交 .env.example）——
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+
+# —— 前端（React + Vite + Tauri）——
+node_modules/
+dist/
+dist-audit/
+dist-ssr/
+.vite/
+src-tauri/target/
+
+# —— 本地数据/缓存（邮件本地库、附件 blob、全文索引）——
+/data
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# —— Python ——
+__pycache__/
+*.py[cod]
+.venv/
+
+# —— 临时与工具 ——
+/tmp/
+/.tmp/
+/.t3-code/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.playwright-mcp/
+playwright-report/
+coverage/
+*.tsbuildinfo
+.agents/
+.claude/skills
+
+# 沙箱测试用 GreenMail jar(持久化,不随 tmp 清理,不入库)
+/tools/sandbox/
+
+# 脱敏模型离线准备产物(模型二进制与 Python 虚拟环境,不入库)
+/tools/deid-model/models_cache/
+/tools/deid-model/models/
+/tools/deid-model/.venv/
+*.onnx
+*.exe
+*.dll
+*.jar
+
+# 调试会话残留(终端输出、playwright results、MCP server 缓存、临时 HTML)
+terminals/
+test-results/
+artifacts/
+mcps/
+src/uitest.html
+.pi/
+
+# —— 覆盖率 ——
+*.profraw
+*.profdata

@@ -1,0 +1,13 @@
+[project]
+name = "deid-model"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "hf-xet>=1.6.0",
+    "huggingface-hub>=1.31.0",
+    "numpy>=2.5.3",
+    "onnx>=1.22.0",
+    "onnxruntime-qnn>=2.6.0",
+    "tokenizers>=0.23.2",
+    "transformers>=5.17.0",
+]

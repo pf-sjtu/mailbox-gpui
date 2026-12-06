@@ -1,0 +1,178 @@
+{
+  "runs": [
+    {
+      "round": 8,
+      "private_desktop": "MailboxAcceptance-2394e2bd2ebf4383993297e6757982ed",
+      "input_desktop_before": "Default",
+      "before": {
+        "foreground_hwnd": 198234,
+        "cursor": [
+          1179,
+          339
+        ],
+        "last_input_tick": 73079203
+      },
+      "samples": 874,
+      "foreground_changes": 3,
+      "cursor_changes": 97,
+      "cursor_changes_with_last_input_change": 97,
+      "worker_pid": 36740,
+      "worker_exit_code": 1,
+      "private_desktop_closed": true,
+      "after": {
+        "foreground_hwnd": 198234,
+        "cursor": [
+          485,
+          803
+        ],
+        "last_input_tick": 73227671
+      },
+      "input_desktop_after": "Default"
+    },
+    {
+      "round": 808,
+      "private_desktop": "MailboxAcceptance-c4b3a6e350b9486f830f3c9eef21e594",
+      "input_desktop_before": "Default",
+      "before": {
+        "foreground_hwnd": 198234,
+        "cursor": [
+          854,
+          391
+        ],
+        "last_input_tick": 73517750
+      },
+      "samples": 1277,
+      "foreground_changes": 2,
+      "cursor_changes": 33,
+      "cursor_changes_with_last_input_change": 33,
+      "worker_pid": 21456,
+      "worker_exit_code": 1,
+      "private_desktop_closed": true,
+      "after": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          781,
+          233
+        ],
+        "last_input_tick": 73684906
+      },
+      "input_desktop_after": "Default"
+    },
+    {
+      "round": 809,
+      "private_desktop": "MailboxAcceptance-2f653f0b99c94213a71488ed322e854e",
+      "input_desktop_before": "Default",
+      "before": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          957,
+          479
+        ],
+        "last_input_tick": 73757468
+      },
+      "samples": 254,
+      "foreground_changes": 2,
+      "cursor_changes": 52,
+      "cursor_changes_with_last_input_change": 52,
+      "worker_pid": 36456,
+      "worker_exit_code": 0,
+      "private_desktop_closed": true,
+      "after": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          77,
+          575
+        ],
+        "last_input_tick": 73787500
+      },
+      "input_desktop_after": "Default"
+    },
+    {
+      "round": 810,
+      "private_desktop": "MailboxAcceptance-3771979ae0764ad1b7777c9dd591b8c4",
+      "input_desktop_before": "Default",
+      "before": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          77,
+          575
+        ],
+        "last_input_tick": 73787500
+      },
+      "samples": 145,
+      "foreground_changes": 0,
+      "cursor_changes": 20,
+      "cursor_changes_with_last_input_change": 20,
+      "worker_pid": 32008,
+      "worker_exit_code": 0,
+      "private_desktop_closed": true,
+      "after": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          253,
+          71
+        ],
+        "last_input_tick": 73812828
+      },
+      "input_desktop_after": "Default"
+    },
+    {
+      "round": 811,
+      "private_desktop": "MailboxAcceptance-9d4ed937997c442990cabd63f8b9695b",
+      "input_desktop_before": "Default",
+      "before": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          253,
+          71
+        ],
+        "last_input_tick": 73813171
+      },
+      "samples": 60,
+      "foreground_changes": 0,
+      "cursor_changes": 5,
+      "cursor_changes_with_last_input_change": 5,
+      "worker_pid": 2068,
+      "worker_exit_code": 0,
+      "private_desktop_closed": true,
+      "after": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          61,
+          70
+        ],
+        "last_input_tick": 73820546
+      },
+      "input_desktop_after": "Default"
+    },
+    {
+      "round": 812,
+      "private_desktop": "MailboxAcceptance-b0c72a32b63c468b830d6927f7828cb4",
+      "input_desktop_before": "Default",
+      "before": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          699,
+          925
+        ],
+        "last_input_tick": 73898562
+      },
+      "samples": 146,
+      "foreground_changes": 0,
+      "cursor_changes": 4,
+      "cursor_changes_with_last_input_change": 4,
+      "worker_pid": 13880,
+      "worker_exit_code": 0,
+      "private_desktop_closed": true,
+      "after": {
+        "foreground_hwnd": 788492,
+        "cursor": [
+          775,
+          653
+        ],
+        "last_input_tick": 73916937
+      },
+      "input_desktop_after": "Default"
+    }
+  ]
+}

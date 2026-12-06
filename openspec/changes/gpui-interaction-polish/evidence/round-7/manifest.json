@@ -1,0 +1,552 @@
+{
+  "round": 705,
+  "scenarios": [
+    {
+      "id": "search-advanced",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a1fddfec2ea9a8a029f15abc07a880b820f97c4478c73405b458f33544555290",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 37484,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2353,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 5.098
+    },
+    {
+      "id": "search-advanced-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "825aa540a87a9c91e0c782471991554fc47669f9a9131954bc44fae7ad675456",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 35132,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2225,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 5.452
+    },
+    {
+      "id": "search-sorted",
+      "width": 1440,
+      "height": 900,
+      "sha256": "210d637eec7a7822972f0da1139cdfaf85cc175e134c5fa4f529c3cb7fe36c32",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 30552,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2287,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.587
+    },
+    {
+      "id": "search-sorted-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0541825c0caafdfe2c37c40d621b18a23544ba9b8baa3857bdc7b9d4e9624918",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 34032,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2371,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.654
+    },
+    {
+      "id": "sort-menu",
+      "width": 1440,
+      "height": 900,
+      "sha256": "df1b48e6e830d772d3dbb96956ea349b5464ed7cb858b851d29f7ca83850e728",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 34708,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2451,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 5.146
+    },
+    {
+      "id": "sort-menu-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "3f61ce29f21dc912605af1ebfd23dcdabbeb93516dc1f95bea5722432ed03dd5",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 36260,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2479,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 5.776
+    },
+    {
+      "id": "move-four-batches",
+      "width": 480,
+      "height": 700,
+      "sha256": "bce40d99ca03b15b84c749c53d986d11e5fabf4194b90f4de7956f646011c396",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        480,
+        700
+      ],
+      "target_pid": 20840,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        724,
+        1097
+      ],
+      "distinct_sampled_colors": 1326,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.653
+    },
+    {
+      "id": "move-four-batches-dark",
+      "width": 480,
+      "height": 700,
+      "sha256": "cf81310087b5dc13f0fc80c0ca6b396e67bd6be8893ef67b48c1a154880b866b",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        480,
+        700
+      ],
+      "target_pid": 33752,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        724,
+        1097
+      ],
+      "distinct_sampled_colors": 1389,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.892
+    },
+    {
+      "id": "dot-hierarchy",
+      "width": 1440,
+      "height": 900,
+      "sha256": "04a84aa8e6d29ff7f9dd153898deed101f31cef6c4b6cbacf6c474e8576b6d81",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 39896,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2396,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 5.588
+    },
+    {
+      "id": "dot-hierarchy-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "46aa3c66adb1b553ca042532bf4875f047b48ba5f5061e58a0fb2dac614d9680",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 39412,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2466,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.139
+    },
+    {
+      "id": "search-filtered",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ca4b842f609027b3fbd1594616b569a72d06a14cd29d6026ee311c3e49576a93",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 31008,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 1126,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 8.309
+    },
+    {
+      "id": "search-filtered-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "98483928907316c56262611e2b602ed6de14a1c25da7b29e1c983be13177f91b",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 32772,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 1002,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.73
+    },
+    {
+      "id": "search-legacy-sort",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e1d102d9825df6958c06562ddff5915d4e7e4a4202d24c2f5265c6da5fcec2d9",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 6012,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2025,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.39
+    },
+    {
+      "id": "search-legacy-sort-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ef5c9ffd8ce272c8dba096dd912d7685579d4e0ac4c49d1cda245ce3f3dd8a4f",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 35336,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2128,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.215
+    },
+    {
+      "id": "drag-hierarchy-missing",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c0a2314f193c9b106e2b4d71047bfaa17665e8183cc78ba2e55c5b243742fd20",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 27672,
+      "drag_geometry": {
+        "pointer": [
+          183.66667,
+          603.6667
+        ],
+        "badge": [
+          199.33334,
+          626
+        ]
+      },
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2538,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.127
+    },
+    {
+      "id": "drag-hierarchy-missing-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e2cb8c45c0f34b9cf15fbcc12a5595a994bc058673f6ac41cb065bfd8ab58d6b",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 12884,
+      "drag_geometry": {
+        "pointer": [
+          183.66667,
+          603.6667
+        ],
+        "badge": [
+          199.33334,
+          626
+        ]
+      },
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2598,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.004
+    },
+    {
+      "id": "drag-hierarchy-mismatch",
+      "width": 1440,
+      "height": 900,
+      "sha256": "2aeec9b71bd8c61504f13a64ba9c21e7c726ddcc1a0e541163fab23293082191",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 34212,
+      "drag_geometry": {
+        "pointer": [
+          183.66667,
+          573.6667
+        ],
+        "badge": [
+          199.33334,
+          596
+        ]
+      },
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2529,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 6.781
+    },
+    {
+      "id": "drag-hierarchy-mismatch-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f4eafc6009e745b7ff1740dabd2949b90b244636a9f32b658e65b6c58f67f4b3",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 35064,
+      "drag_geometry": {
+        "pointer": [
+          183.66667,
+          573.6667
+        ],
+        "badge": [
+          199.33334,
+          596
+        ]
+      },
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2599,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.717
+    }
+  ],
+  "build_error": null,
+  "binary_sha256": "5efcab9c2ef731fb01d7651bc997b6699eaa248f7e9e3c210535337ad539e523",
+  "native_credential_imports": []
+}

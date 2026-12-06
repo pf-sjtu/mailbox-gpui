@@ -1,0 +1,46 @@
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+    Finished `test` profile [unoptimized] target(s) in 7.82s
+     Running tests\search_index\main.rs (target\debug\deps\search_index-0b562827e31bedb4.exe)
+
+running 2 tests
+
+thread 'round12::round12_readonly_search_retains_both_hits_when_one_payload_is_corrupt' (38260) panicked at crates\storage\tests\search_index\round12.rs:56:69:
+called `Result::unwrap()` on an `Err` value: Storage { code: "SQLITE_ERROR", message: "Conversion error from type Blob at index: 1, validation error SEARCH_INDEX_PAYLOAD_INVALID: 全文索引列数据无效", retryable: false }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test round12::round12_readonly_search_retains_both_hits_when_one_payload_is_corrupt ... FAILED
+
+thread 'round12::round12_last_migration_batch_registers_space_reclamation' (9028) panicked at crates\storage\tests\search_index\round12.rs:32:5:
+迁移释放旧索引后应登记物理空间回收
+test round12::round12_last_migration_batch_registers_space_reclamation ... FAILED
+
+failures:
+
+failures:
+    round12::round12_last_migration_batch_registers_space_reclamation
+    round12::round12_readonly_search_retains_both_hits_when_one_payload_is_corrupt
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 23 filtered out; finished in 1.55s
+
+error: test failed, to rerun pass `-p mailbox-storage --test search_index`
+
+Windows SQLite VFS 映射基线，修复前
+2026-12-05T03:16:14.8481559+08:00
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+    Finished `test` profile [unoptimized] target(s) in 6.46s
+     Running unittests src\lib.rs (target\debug\deps\mailbox_storage-cf3a54fb5f0b82fe.exe)
+
+running 1 test
+
+thread 'store::database_space::tests::round12_reclaims_physical_file_with_idle_mapped_db_workers' (33564) panicked at crates\storage\src\store\database_space_tests.rs:285:5:
+idle worker mappings pinned 11083776 bytes (before 11083776)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test store::database_space::tests::round12_reclaims_physical_file_with_idle_mapped_db_workers ... FAILED
+
+failures:
+
+failures:
+    store::database_space::tests::round12_reclaims_physical_file_with_idle_mapped_db_workers
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 56 filtered out; finished in 0.34s
+
+error: test failed, to rerun pass `-p mailbox-storage --lib`

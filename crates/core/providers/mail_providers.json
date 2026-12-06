@@ -1,0 +1,119 @@
+[
+  {
+    "domain": "qq.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "imap.qq.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.qq.com", "port": 465, "security": "ssl"},
+    "auth_hint": "app_password",
+    "auth_secret_label": "授权码",
+    "auth_help_url": "https://mail.qq.com/"
+  },
+  {
+    "domain": "163.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "imap.163.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.163.com", "port": 465, "security": "ssl"},
+    "auth_hint": "app_password",
+    "auth_secret_label": "客户端授权密码",
+    "auth_help_url": "https://mail.163.com/"
+  },
+  {
+    "domain": "126.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "imap.126.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.126.com", "port": 465, "security": "ssl"},
+    "auth_hint": "app_password",
+    "auth_secret_label": "客户端授权密码",
+    "auth_help_url": "https://mail.126.com/"
+  },
+  {
+    "domain": "yeah.net",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "imap.yeah.net", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.yeah.net", "port": 465, "security": "ssl"},
+    "auth_hint": "app_password",
+    "auth_secret_label": "客户端授权密码",
+    "auth_help_url": "https://www.yeah.net/"
+  },
+  {
+    "domain": "139.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "imap.139.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.139.com", "port": 465, "security": "ssl"},
+    "auth_hint": "app_password",
+    "auth_secret_label": "授权码",
+    "auth_help_url": "https://mail.10086.cn/"
+  },
+  {
+    "domain": "gmail.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "imap.gmail.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.gmail.com", "port": 465, "security": "ssl"},
+    "auth_hint": "oauth2",
+    "auth_secret_label": "OAuth2 授权"
+  },
+  {
+    "domain": "outlook.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "outlook.office365.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.office365.com", "port": 587, "security": "starttls"},
+    "auth_hint": "oauth2",
+    "auth_secret_label": "OAuth2 授权"
+  },
+  {
+    "domain": "hotmail.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "outlook.office365.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.office365.com", "port": 587, "security": "starttls"},
+    "auth_hint": "oauth2",
+    "auth_secret_label": "OAuth2 授权"
+  },
+  {
+    "domain": "live.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "outlook.office365.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.office365.com", "port": 587, "security": "starttls"},
+    "auth_hint": "oauth2",
+    "auth_secret_label": "OAuth2 授权"
+  },
+  {
+    "domain": "msn.com",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "outlook.office365.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.office365.com", "port": 587, "security": "starttls"},
+    "auth_hint": "oauth2",
+    "auth_secret_label": "OAuth2 授权"
+  },
+  {
+    "domain": "outlook.cn",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "outlook.office365.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.office365.com", "port": 587, "security": "starttls"},
+    "auth_hint": "oauth2",
+    "auth_secret_label": "OAuth2 授权"
+  },
+  {
+    "domain": "live.cn",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "outlook.office365.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.office365.com", "port": 587, "security": "starttls"},
+    "auth_hint": "oauth2",
+    "auth_secret_label": "OAuth2 授权"
+  },
+  {
+    "domain": "hotmail.co.uk",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "outlook.office365.com", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "smtp.office365.com", "port": 587, "security": "starttls"},
+    "auth_hint": "oauth2",
+    "auth_secret_label": "OAuth2 授权"
+  },
+  {
+    "domain": "alumni.sjtu.edu.cn",
+    "protocol": "imap_smtp",
+    "incoming": {"host": "mail.alumni.sjtu.edu.cn", "port": 993, "security": "ssl"},
+    "outgoing": {"host": "mail.alumni.sjtu.edu.cn", "port": 465, "security": "ssl"},
+    "auth_hint": "app_password",
+    "auth_secret_label": "授权码"
+  }
+]

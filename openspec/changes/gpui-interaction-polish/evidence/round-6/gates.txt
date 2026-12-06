@@ -1,0 +1,59 @@
+2026-12-04T22:59:02+08:00
+
+cargo fmt --all --check
+exit 0
+
+cargo clippy --workspace --all-targets -- -D warnings
+Blocking waiting for file lock on build directory
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 56.05s
+exit 0
+
+cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 12.49s
+exit 0
+
+cargo test --workspace --no-fail-fast
+{"targets": 88, "passed": 1402, "failed": 0, "ignored": 46, "linker_warnings": ["LNK4098", "LNK4099", "LNK4204"]}
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_windows_events
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit 0
+
+openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid
+exit 0
+
+对应回归与 Exchange 并行回归
+test message::empty_folder::tests::jmap_remote_role_requires_explicit_assignment_before_local_cleanup ... ok
+test exchange::empty_folder::ews_explicit_empty_role_rechecks_rename_move_and_removal_before_writing ... ok
+test folder::tests::imap_reparent_uses_list_delimiter_and_keeps_wire_names_verbatim ... ok
+test imap::folders::role_tests::list_and_xlist_resolve_roles_without_mistaking_nested_names ... ok
+test tests::triage::heal_missing_dates_continues_after_the_first_slice_budget ... ok
+test legacy_search_pages_all_matches_using_the_original_order ... ok
+test messages::search_refresh_rebuilds_the_loaded_prefix_and_continuation_after_changes ... ok
+test state::actions_bridge::tests::refresh_replaces_all_loaded_pages_and_rejects_a_duplicate_continuation ... ok
+test views::mail_search::form::tests::editing_advanced_fields_replaces_duplicates_and_relative_date_aliases ... ok
+test views::mail_search::form::tests::advanced_fields_preserve_query_conditions ... ok
+test search_or_binds_to_the_adjacent_phrase_and_excludes_only_exact_phrases ... ok
+test messages::search_resolves_localized_and_disambiguated_folder_names ... ok
+test exchange::exchange_reader_repairs_cached_body_and_saves_attachments ... ok
+test exchange::exchange_failed_mime_repair_keeps_legacy_body_and_rejects_stale_publication ... ok
+
+日期回填隔离测试单独执行
+running 1 test
+[heal] MIME date repair: total=1200, pending=true
+[heal] MIME date repair: total=1205, pending=false
+test tests::triage::heal_missing_dates_continues_after_the_first_slice_budget ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 458 filtered out; finished in 6.58s
+
+exit 0

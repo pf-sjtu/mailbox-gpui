@@ -1,0 +1,3 @@
+# 历史变更以设计、迭代规范和证据记录。
+schema: spec-driven
+skip_specs: true

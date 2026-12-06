@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>mail link open probe</title>
+  </head>
+  <body>
+    <h1>Link open probe</h1>
+    <pre id="log"></pre>
+    <iframe id="frame" style="width: 100%; height: 240px; border: 1px solid #ccc"></iframe>
+    <script>
+      const logEl = document.getElementById("log");
+      const opened = [];
+      window.__opened = opened;
+      function log(msg) {
+        logEl.textContent += msg + "\n";
+        console.log(msg);
+      }
+
+      // 与 MailHtmlFrame.isDomElement 一致：禁止 instanceof Element
+      function isDomElement(target) {
+        return (
+          target != null &&
+          typeof target === "object" &&
+          target.nodeType === 1 &&
+          typeof target.closest === "function"
+        );
+      }
+
+      function normalize(url) {
+        try {
+          const u = new URL(String(url).trim());
+          if (u.protocol !== "http:" && u.protocol !== "https:") return null;
+          return u.href;
+        } catch {
+          return null;
+        }
+      }
+
+      function resolveOpen(event, target) {
+        if (!isDomElement(target)) {
+          log("not element: instanceof=" + (target instanceof Element) + " nodeType=" + (target && target.nodeType));
+          return null;
+        }
+        const a = target.closest("a[data-safe-href]");
+        if (!a) return null;
+        const raw = a.getAttribute("data-safe-href");
+        if (!raw) return null;
+        if (event.type === "click") {
+          if (typeof event.button === "number" && event.button !== 0) return null;
+        } else if (event.type === "auxclick") {
+          if (event.button !== 1) return null;
+        } else {
+          return null;
+        }
+        return normalize(raw);
+      }
+
+      const srcDoc = `<!doctype html>
+<html><head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'none'">
+<style>
+a.safe-external-link { color: blue; cursor: pointer; text-decoration: underline; }
+</style>
+</head>
+<body>
+<p>before</p>
+<a class="safe-external-link" data-safe-href="https://example.com/from-probe" title="https://example.com/from-probe\\n单击打开">点我打开 [example.com…]</a>
+<p>after</p>
+</body></html>`;
+
+      const frame = document.getElementById("frame");
+      let wiredDoc = null;
+
+      function tryWire() {
+        try {
+          const doc = frame.contentDocument;
+          log(
+            "tryWire contentDocument=" +
+              !!doc +
+              " body=" +
+              !!(doc && doc.body) +
+              " sandbox=" +
+              frame.sandbox.value +
+              " childinstanceof=" +
+              (doc && doc.body && doc.body.firstElementChild
+                ? doc.querySelector("a") instanceof Element
+                : "n/a")
+          );
+          if (!doc || !doc.body) return;
+          if (wiredDoc === doc) return;
+          wiredDoc = doc;
+          doc.addEventListener(
+            "click",
+            (event) => {
+              log(
+                "click ctrl=" +
+                  event.ctrlKey +
+                  " instanceofElement=" +
+                  (event.target instanceof Element) +
+                  " isDomElement=" +
+                  isDomElement(event.target)
+              );
+              const url = resolveOpen(event, event.target);
+              log("resolveOpen -> " + url);
+              if (url) {
+                opened.push(url);
+                window.__lastOpened = url;
+                event.preventDefault();
+                event.stopPropagation();
+              }
+            },
+            true
+          );
+          log("wired listeners on contentDocument");
+        } catch (e) {
+          log("tryWire error: " + e);
+        }
+      }
+
+      frame.sandbox = "allow-same-origin";
+      frame.addEventListener("load", () => {
+        log("load fired");
+        tryWire();
+      });
+      frame.srcdoc = srcDoc;
+      setTimeout(tryWire, 0);
+      setTimeout(tryWire, 50);
+      setTimeout(tryWire, 200);
+
+      window.__tryWire = tryWire;
+      window.__frame = frame;
+    </script>
+  </body>
+</html>

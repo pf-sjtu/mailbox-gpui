@@ -1,0 +1,32 @@
+[package]
+name = "mailbox-deid-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "独立本地脱敏检测 HTTP 服务（回环 + Bearer 鉴权）"
+
+[[bin]]
+name = "deid-server"
+path = "src/main.rs"
+
+[dependencies]
+axum.workspace = true
+mailbox-keyring.workspace = true
+mailbox-deid = { path = "../deid" }
+rand.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.10"
+thiserror.workspace = true
+tokio.workspace = true
+toml.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+reqwest.workspace = true
+tempfile.workspace = true
+tower.workspace = true
+
+[lints]
+workspace = true

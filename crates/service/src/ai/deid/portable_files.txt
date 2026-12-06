@@ -1,0 +1,13 @@
+deid-server.exe
+models/labels.json
+models/manifest.json
+models/model_128.onnx
+models/tokenizer.json
+ort/onnxruntime.dll
+ort/onnxruntime_providers_qnn.dll
+ort/onnxruntime_providers_shared.dll
+ort/QnnHtp.dll
+ort/QnnHtpV73Stub.dll
+MSVCP140.dll
+MSVCP140_1.dll
+VCRUNTIME140.dll

@@ -1,0 +1,175 @@
+{
+  "worker_desktop": "MailboxAcceptance-0038585716e748179e24ffdbd8fb0c48",
+  "input_desktop": "Default",
+  "scenarios": [
+    {
+      "scene": "menu-folder",
+      "launcher_pid": 18376,
+      "pid": 36128,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "hwnd": 4264772,
+      "baseline": {
+        "file": "baseline.png",
+        "sha256": "df3f8adacb3f1512f39f00162dd7830d903f0fd977c7510892489f05a8716b85",
+        "size": [
+          2164,
+          1397
+        ],
+        "state": {
+          "rect": [
+            829,
+            341,
+            3011,
+            1747
+          ],
+          "frame": [
+            838,
+            341,
+            3002,
+            1738
+          ],
+          "maximized": false,
+          "minimized": false,
+          "foreground_is_target": false
+        },
+        "distinct_colors": 649,
+        "distinct_client_colors": 361,
+        "rendered_client": true,
+        "caption_sample": "#f0ece6",
+        "toolbar_sample": "#f0ece6",
+        "dwm": {
+          "immersive_dark_mode": {
+            "hresult": "0x00000000",
+            "value": 0
+          },
+          "caption_color": {
+            "hresult": "0x80070057",
+            "value": null
+          },
+          "text_color": {
+            "hresult": "0x80070057",
+            "value": null
+          }
+        }
+      },
+      "uia": {
+        "nodes": 137,
+        "truncated": false,
+        "buttons": 114,
+        "empty_button_names": [],
+        "buttons_with_help_text": [],
+        "focusable": 132,
+        "roles": {
+          "Window": 1,
+          "Button": 114,
+          "Group": 1,
+          "Edit": 1,
+          "ListItem": 11,
+          "Menu": 1,
+          "RadioButton": 4,
+          "MenuItem": 4
+        }
+      },
+      "uia_regressions": [],
+      "target_terminate_requested": true,
+      "target_exited": true,
+      "reaped_pid": 36128,
+      "exit_code": 0,
+      "profile_removed": true
+    },
+    {
+      "scene": "quick-filters-narrow",
+      "launcher_pid": 35712,
+      "pid": 10332,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "hwnd": 4330308,
+      "baseline": {
+        "file": "baseline.png",
+        "sha256": "64f4f6f89f9be5f6b122789cfb20d15fc83c2c553017ba54c73622f6b88a1d0e",
+        "size": [
+          2164,
+          1397
+        ],
+        "state": {
+          "rect": [
+            829,
+            341,
+            3011,
+            1747
+          ],
+          "frame": [
+            838,
+            341,
+            3002,
+            1738
+          ],
+          "maximized": false,
+          "minimized": false,
+          "foreground_is_target": false
+        },
+        "distinct_colors": 606,
+        "distinct_client_colors": 307,
+        "rendered_client": true,
+        "caption_sample": "#f0ece6",
+        "toolbar_sample": "#f0ece6",
+        "dwm": {
+          "immersive_dark_mode": {
+            "hresult": "0x00000000",
+            "value": 0
+          },
+          "caption_color": {
+            "hresult": "0x80070057",
+            "value": null
+          },
+          "text_color": {
+            "hresult": "0x80070057",
+            "value": null
+          }
+        }
+      },
+      "uia": {
+        "nodes": 132,
+        "truncated": false,
+        "buttons": 114,
+        "empty_button_names": [],
+        "buttons_with_help_text": [],
+        "focusable": 131,
+        "roles": {
+          "Window": 1,
+          "Button": 114,
+          "Group": 1,
+          "Edit": 1,
+          "ListItem": 11,
+          "RadioButton": 4
+        }
+      },
+      "uia_regressions": [],
+      "target_terminate_requested": true,
+      "target_exited": true,
+      "reaped_pid": 10332,
+      "exit_code": 0,
+      "profile_removed": true
+    }
+  ],
+  "binary": {
+    "path": "本地验收产物，未随仓库发布",
+    "sha256": "bfcf769103cbea0088d23c4e6ba2dab1822bd1802b3bb26fe61a46bb8f35ecb3",
+    "machine": "0xaa64",
+    "manifest": "本地验收产物，未随仓库发布",
+    "file_stamp": [
+      21110623259902561,
+      98031104,
+      1796383947052402300
+    ]
+  }
+}

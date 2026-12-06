@@ -1,0 +1,4 @@
+您好，
+您的订单已发货，收件人邓勇，地址苏州高新区临溪路289号，联系电话 15899183040。物流详情见 http://corp.example.com/notice/p4s3eliq。
+系统检测到账户 notice@example.com 异地登录，若非本人操作请访问 http://corp.example.com/notice/p4s3eliq 冻结，或致电 15899183040。
+邓勇 敬上

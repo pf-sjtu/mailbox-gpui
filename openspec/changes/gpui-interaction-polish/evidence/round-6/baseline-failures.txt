@@ -1,0 +1,56 @@
+R5-01 / R5-02 / R5-07：隔离对照旧分支
+.tmp/r6-gates/red-replay.txt
+thread 'folder::tests::imap_reparent_uses_list_delimiter_and_keeps_wire_names_verbatim' (16576) panicked at crates\service\src\folder\tests.rs:379:9:
+assertion `left == right` failed: LIST delimiter /
+  left: "Reports/项目&"
+ right: "Reports./&mHl27g-&-"
+
+thread 'message::empty_folder::tests::jmap_remote_role_requires_explicit_assignment_before_local_cleanup' (33332) panicked at crates\service\src\message\empty_folder.rs:370:9:
+assertion failed: prepare(&store, &config, folder.id).is_err()
+
+thread 'exchange::empty_folder::ews_explicit_empty_role_rechecks_rename_move_and_removal_before_writing' (35752) panicked at crates\service\tests\service_flows\exchange\empty_folder.rs:111:9:
+assertion `left == right` failed: renamed: Ok(Server)
+  left: true
+ right: false
+
+thread 'messages::search_resolves_localized_and_disambiguated_folder_names' (37208) panicked at crates\service\tests\service_flows\messages.rs:208:9:
+assertion `left == right` failed: in:收件箱
+  left: []
+ right: ["03b2c75b-e918-483f-9d36-ff540872995d", "3c13ee48-c3b2-43d3-a58c-40bf4bfef360"]
+
+对照脚本退出 0，同一套四项测试分别因上述断言退出 101。
+
+R5-03：回填单轮预算
+.tmp/ui-polish-r6-red-date-final.log
+thread 'tests::triage::heal_missing_dates_continues_after_the_first_slice_budget' (38064) panicked at crates\service\src\tests\triage.rs:190:5:
+assertion `left == right` failed
+  left: 1200
+ right: 1205
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 457 filtered out; finished in 4.15s
+
+R5-04 / R5-06：旧索引分页及相邻 OR
+.tmp/ui-polish-r6-red-storage.log
+thread 'legacy_search_pages_all_matches_using_the_original_order' (29240) panicked at crates\storage\tests\listing.rs:608:5:
+assertion `left == right` failed
+  left: 20
+ right: 21
+
+thread 'search_or_binds_to_the_adjacent_phrase_and_excludes_only_exact_phrases' (32148) panicked at crates\storage\tests\listing.rs:639:5:
+assertion `left == right` failed
+  left: []
+ right: [89bb6655-ca5e-4923-95b6-7a92958746c0, f45cbefb-66aa-4f7c-9b3a-3992c368baeb]
+test default_search_orders_by_receipt_even_when_older_mail_is_more_relevant ... ok
+test search_or_binds_to_the_adjacent_phrase_and_excludes_only_exact_phrases ... FAILED
+
+test result: FAILED. 4 passed; 2 failed; 0 ignored; 0 measured; 9 filtered out; finished in 1.41s
+
+R5-05：表单与解析结果不一致
+.tmp/ui-polish-r6-red-form.log
+thread 'views::mail_search::form::tests::editing_advanced_fields_replaces_duplicates_and_relative_date_aliases' (38564) panicked at crates\gpui-app\src\views\mail_search\form.rs:315:9:
+assertion `left == right` failed
+  left: "first"
+ right: "last"
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 50 filtered out; finished in 0.00s
+

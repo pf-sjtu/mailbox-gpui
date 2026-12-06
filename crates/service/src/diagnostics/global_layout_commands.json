@@ -1,0 +1,81 @@
+{
+  "account_list": [],
+  "saved_search_list": [],
+  "message_list_page": { "items": [], "last_cursor": null, "has_more": false },
+  "runtime_snapshot": { "runs": [], "activeConnections": 0 },
+  "sync_preferences_get": {
+    "version": 1,
+    "autoSyncEnabled": false,
+    "pollIntervalMinutes": 10,
+    "defaultLookbackDays": 30,
+    "syncSubscribedOnly": false
+  },
+  "sync_preferences_set": {
+    "version": 1,
+    "autoSyncEnabled": false,
+    "pollIntervalMinutes": 10,
+    "defaultLookbackDays": 30,
+    "syncSubscribedOnly": false
+  },
+  "notification_settings_set": { "systemEnabled": false, "soundEnabled": false },
+  "layout_preference_get": {
+    "sidebarCollapsed": false,
+    "listCollapsed": false,
+    "readerCollapsed": false,
+    "mobileNavigation": "tabs",
+    "sidebarWidth": 360,
+    "listWidth": 560
+  },
+  "app_lock_status": {
+    "enabled": false,
+    "locked": false,
+    "passphrase_configured": false,
+    "auto_lock_timeout_secs": null,
+    "failed_attempts": 0,
+    "max_failed_attempts": 5
+  },
+  "app_lock_record_activity": {
+    "enabled": false,
+    "locked": false,
+    "passphrase_configured": false,
+    "auto_lock_timeout_secs": null,
+    "failed_attempts": 0,
+    "max_failed_attempts": 5
+  },
+  "tempmail_config_status": {
+    "worker_domain": "worker.example.test",
+    "email_domain": "mail.example.test",
+    "has_admin_password": true,
+    "global_inbox_enabled": false
+  },
+  "temp_mail_global_inbox_set_enabled": {
+    "worker_domain": "worker.example.test",
+    "email_domain": "mail.example.test",
+    "has_admin_password": true,
+    "global_inbox_enabled": true
+  },
+  "temp_mail_address_list": [],
+  "temp_mail_address_search": { "items": [], "total": 0, "limit": 50, "offset": 0, "query": "" },
+  "temp_mail_global_inbox_page": {
+    "items": [
+      {
+        "id": 851,
+        "subject": "MAILBOX-GLOBAL-LAYOUT-ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-全局管理邮箱超长主题换行和缩略检查用于验证窄屏与高缩放的列表和详情操作依然可见可用",
+        "source": "synthetic-long-sender-address-012345678901234567890123456789@synthetic-long-outbound-delivery-subdomain-0123456789012345678.synthetic-long-relay-subdomain-01234567890123456789012345678.example.test",
+        "address": "synthetic-long-recipient-address-012345678901234567890123456@synthetic-long-inbound-delivery-subdomain-01234567890123456789.synthetic-long-mailbox-subdomain-0123456789012345678901234567.example.test",
+        "created_at": "2026-11-21T00:00:00Z"
+      }
+    ],
+    "next_offset": 10
+  },
+  "temp_mail_global_inbox_detail": {
+    "id": 851,
+    "subject": "MAILBOX-GLOBAL-LAYOUT-ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-全局管理邮箱超长主题换行和缩略检查用于验证窄屏与高缩放的列表和详情操作依然可见可用",
+    "source": "synthetic-long-sender-address-012345678901234567890123456789@synthetic-long-outbound-delivery-subdomain-0123456789012345678.synthetic-long-relay-subdomain-01234567890123456789012345678.example.test",
+    "created_at": "2026-11-21T00:00:00Z",
+    "raw": null,
+    "text": "MAILBOX-GLOBAL-LAYOUT-FIXTURE\nSynthetic local diagnostic sample. 合成样本。",
+    "html": null,
+    "codes": []
+  }
+}

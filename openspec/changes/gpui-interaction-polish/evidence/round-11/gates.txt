@@ -1,0 +1,65 @@
+2026-12-05T02:27:10.2894850+08:00
+ARM64 Debug | PERL=MSYS2/clangarm64/bin/perl.exe CARGO_INCREMENTAL=0 CARGO_PROFILE_TEST_DEBUG=0
+工作区测试使用隔离 USERPROFILE/APPDATA/LOCALAPPDATA，保留测试 feature 的内存凭据实现。
+host: aarch64-pc-windows-msvc
+2026-12-05T02:27:10.5874039+08:00 cargo fmt --all --check
+2026-12-05T02:27:14.8686207+08:00 exit=0
+
+2026-12-05T02:27:14.8728200+08:00 cargo clippy --workspace --all-targets -- -D warnings
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Checking mailbox-agent v0.1.0 (crates\agent-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 30.22s
+2026-12-05T02:27:45.5972489+08:00 exit=0
+
+2026-12-05T02:27:45.5995482+08:00 cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+    Checking mailbox-storage v0.1.0 (crates\storage)
+    Checking mailbox-sync v0.1.0 (crates\sync)
+    Checking mailbox-service v0.1.0 (crates\service)
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 29.48s
+2026-12-05T02:28:15.4766897+08:00 exit=0
+
+2026-12-05T02:28:15.4786831+08:00 cargo test --workspace --no-fail-fast
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_sync
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_windows_events
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+targets=88 passed=1429 failed=0 ignored=47
+test ews_sync::tests::exchange_preview_backfills_current_empty_item_and_keeps_existing_body_index ... ok
+test system::search_positions::tests::round10_cached_mime_supplies_body_recipient_and_attachment_positions ... ok
+test store::ews_recipient_repair::tests::preserves_index_and_retries_when_identity_changes ... ok
+test round11_corpus::round11_storage_and_latency_on_r10_corpus ... ignored, 隔离语料空间和延迟测量
+test round11::round11_phrases_do_not_cross_attachment_elements ... ok
+test round11::round11_index_does_not_persist_fts_column_text ... ok
+test round11::round11_phrases_do_not_cross_search_columns ... ok
+test round11::round11_phrases_do_not_cross_recipient_elements ... ok
+test round11::round11_migration_wraps_to_imported_rows_behind_cursor ... ok
+test round11::round11_v53_upgrade_resumes_and_keeps_legacy_keywords_without_false_phrases ... ok
+MSVC warning LNK4098, warning LNK4099, warning LNK4204
+2026-12-05T02:31:35.0698919+08:00 exit=0
+
+2026-12-05T02:31:35.0726562+08:00 openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid
+2026-12-05T02:31:35.7610983+08:00 exit=0
+
+
+2026-12-05 02:32 +08:00 python scripts/ui_loop.py capture --round 11 --scenarios search-positions-incomplete,search-advanced,search-advanced-dark --ui-size 820x900 --verify-window-size
+ARM64 Debug: 3/3 场景 820×900；客户区 1230×1350 px @ 144 DPI；通过 PNG、PE 架构及隔离清单核验。
+exit=0
+2026-12-05T02:34:25.5595983+08:00
+归档截图及恢复 9.1 勾选后的 openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid
+exit=0

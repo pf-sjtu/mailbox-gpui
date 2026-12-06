@@ -1,0 +1,7 @@
+# AI 外发唯一出口：crates/service/src/ai/deid.rs::llm_send（本地脱敏网关，fail-closed）。
+# app 内新增 LLM 结构化调用必须持有 DeidSession，禁止绕过网关直调 core 函数。
+disallowed-methods = [
+    { path = "mailbox_core::send_llm_structured_json", reason = "AI 外发必须经 crate::ai::llm_send（脱敏网关 fail-closed），不得直调" },
+    { path = "mailbox_core::send_llm_structured_json_guarded", reason = "AI 外发必须经 crate::ai::llm_send_guarded（脱敏网关 fail-closed），不得直调" },
+    { path = "mailbox_core::send_jev_questions", reason = "Jev 判定外发必须经 crate::ai::llm_send_jev（脱敏网关 fail-closed），不得直调" },
+]

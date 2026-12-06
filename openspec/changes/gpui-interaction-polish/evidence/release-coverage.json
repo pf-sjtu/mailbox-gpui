@@ -1,0 +1,90 @@
+{
+  "totals": {
+    "gpui-app": {
+      "production": [
+        12709,
+        22090
+      ],
+      "tests": [
+        624,
+        624
+      ],
+      "harness": [
+        2233,
+        3348
+      ],
+      "entry": [
+        31,
+        260
+      ],
+      "platform": [
+        18,
+        77
+      ]
+    },
+    "service": {
+      "production": [
+        23134,
+        32063
+      ],
+      "tests": [
+        3113,
+        3180
+      ],
+      "platform": [
+        534,
+        787
+      ],
+      "harness": [
+        4,
+        4
+      ]
+    },
+    "storage": {
+      "production": [
+        17333,
+        18973
+      ],
+      "platform": [
+        42,
+        46
+      ],
+      "tests": [
+        1340,
+        1340
+      ],
+      "harness": [
+        48,
+        51
+      ]
+    }
+  },
+  "llvm_lh_lf": {
+    "gpui-app": [
+      16344,
+      27912
+    ],
+    "service": [
+      28065,
+      39685
+    ],
+    "storage": [
+      19165,
+      22094
+    ]
+  },
+  "files_with_different_totals": {
+    "gpui-app": 119,
+    "service": 205,
+    "storage": 98
+  },
+  "method": "Unique executable source lines in LLVM LCOV DA records. Counts are covered lines and mapped lines.",
+  "profiles": {
+    "msvc_original": 184,
+    "rust_lld_final": 219
+  },
+  "native_scenarios": {
+    "contract": 39,
+    "polish": 12
+  }
+}

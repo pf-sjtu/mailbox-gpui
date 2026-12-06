@@ -1,0 +1,51 @@
+2026-12-05T01:01:23.1247801+08:00
+PERL=MSYS2/clangarm64/bin/perl.exe CARGO_INCREMENTAL=0 CARGO_PROFILE_TEST_DEBUG=0
+
+cargo fmt --all --check
+exit=0
+
+cargo clippy --workspace --all-targets -- -D warnings
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 8.42s
+exit=0
+
+cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+    Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.15s
+exit=0
+
+cargo test --workspace --no-fail-fast
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_storage
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_sync
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mailbox_windows_events
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+targets=88 total passed=1418 failed=0 ignored=46
+test views::mail_search::form::parts::tests::round9_edit_keeps_last_scope_without_delimiter_quotes ... ok
+test views::mail_search::form::parts::tests::round9_edit_keeps_unread_and_unclosed_quote ... ok
+test views::mail_search::form::parts::properties::round9_seeded_form_edits_preserve_untouched_ast_nodes ... ok
+test search_ast::round9_ast_scopes_match_single_remaining_and_literal_quoted_names ... ok
+test search_ast::round9_ast_field_edits_keep_unread_filter_in_service ... ok
+test search_query::ast_tests::round9_completion_keeps_diagnostic_and_visible_conditions ... ok
+test search_query::ast_tests::round9_seeded_ast_serialization_is_invertible ... ok
+MSVC linker warnings: LNK4098, LNK4099, LNK4204
+exit=0
+
+openspec validate gpui-interaction-polish --strict
+Change 'gpui-interaction-polish' is valid
+exit=0

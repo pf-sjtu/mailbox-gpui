@@ -1,0 +1,34 @@
+[package]
+name = "mailbox-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = []
+sqlcipher = ["dep:openssl", "rusqlite/bundled-sqlcipher-vendored-openssl"]
+ui-harness = []
+test-secret-store = []
+
+[dependencies]
+aes-gcm = "0.11.0"
+fs4 = { version = "1.1.0", default-features = false }
+jieba-rs.workspace = true
+mailbox-core.workspace = true
+mailbox-sqlite-vacuum = { path = "../sqlite-vacuum" }
+openssl = { version = "0.10.81", optional = true }
+rusqlite = { workspace = true, features = ["hooks"] }
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.11.0"
+tempfile.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+zstd.workspace = true
+
+[dev-dependencies]
+rusqlite.workspace = true
+
+[lints]
+workspace = true

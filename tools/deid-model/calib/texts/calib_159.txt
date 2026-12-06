@@ -1,0 +1,4 @@
+您好，
+系统检测到账户 admin@example.com 异地登录，若非本人操作请访问 http://mail.example.cn/detail/mbfok57x 冻结，或致电 18847715261。
+您的订单已发货，收件人周磊，地址成都市辖区星河湾大道980号，联系电话 18847715261。物流详情见 http://mail.example.cn/detail/mbfok57x。
+上海临溪生物医药股份公司 行政部

@@ -1,0 +1,5 @@
+您好，
+您的订单已发货，收件人马子涵，地址杭州经开区青云路460号27栋2441室，联系电话 15890921473。物流详情见 https://mail.example.cn/detail/c697gbzt。
+系统检测到账户 notice63@corp.example.com 异地登录，若非本人操作请访问 https://mail.example.cn/detail/c697gbzt 冻结，或致电 15890921473。
+此致
+敬礼

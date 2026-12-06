@@ -1,0 +1,352 @@
+{
+  "round": 8,
+  "binary_sha256": "afc5fdedb9e7a977b409528b351e138faebb22b29893558d9d4df3ba26fefd84",
+  "native_credential_imports": [],
+  "scenarios": [
+    {
+      "id": "search-advanced",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a1fddfec2ea9a8a029f15abc07a880b820f97c4478c73405b458f33544555290",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 35264,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2353,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 44.475,
+      "capture_round": 808
+    },
+    {
+      "id": "search-advanced-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "825aa540a87a9c91e0c782471991554fc47669f9a9131954bc44fae7ad675456",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 40940,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2225,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 9.34,
+      "capture_round": 808
+    },
+    {
+      "id": "search-diagnostic",
+      "width": 1440,
+      "height": 900,
+      "sha256": "fc880b67cd9d303251d10e8a3a59dcb5fdff6fbb0193c07bc05fcc785c97b5c1",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 23736,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2343,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.02,
+      "capture_round": 808
+    },
+    {
+      "id": "search-help",
+      "width": 1440,
+      "height": 900,
+      "sha256": "40c779249dd28779d0f082806b4b70c94fdc66f5342df1dd6e757bb7237da42b",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 35040,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2432,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 18.551,
+      "capture_round": 809
+    },
+    {
+      "id": "search-help-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a9096b4d6e8c4080869cd2f7469f0e69629e5055ca0e9c818b34ff7610c61e78",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 8140,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2409,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 10.976,
+      "capture_round": 809
+    },
+    {
+      "id": "search-help-480",
+      "width": 480,
+      "height": 700,
+      "sha256": "9cf009346e50e30bdc2f1bb1928b907ed97217e827bb55c4222474ee417a4b9f",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        480,
+        700
+      ],
+      "target_pid": 36560,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        724,
+        1097
+      ],
+      "distinct_sampled_colors": 995,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.998,
+      "capture_round": 810
+    },
+    {
+      "id": "search-help-480-dark",
+      "width": 480,
+      "height": 700,
+      "sha256": "5dbe0043591285d784e7a79ad1655c78b29c2d5ae0b0d156b5170a800bc2dc42",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        480,
+        700
+      ],
+      "target_pid": 22164,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        724,
+        1097
+      ],
+      "distinct_sampled_colors": 1018,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 7.246,
+      "capture_round": 810
+    },
+    {
+      "id": "search-diagnostic-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a997774ca2d4231e1ef1a5feae43739d41ab55b29baec360fb3767aa81eaaa04",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        900
+      ],
+      "target_pid": 39424,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1397
+      ],
+      "distinct_sampled_colors": 2403,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 4.393,
+      "capture_round": 811
+    },
+    {
+      "id": "search-help-tall",
+      "width": 1440,
+      "height": 1100,
+      "sha256": "4e6eb6e7f8297d142bbacbfbf6f6176046f3818dd29d67f65f344848b54f9754",
+      "error": null,
+      "notes": [],
+      "window_logical_size": [
+        1440,
+        1100
+      ],
+      "target_pid": 30096,
+      "isolation": {
+        "isolated_profile": true,
+        "credential_backend": "memory",
+        "memory_secret_operations": 2,
+        "network_denied": true
+      },
+      "source_size": [
+        2164,
+        1575
+      ],
+      "distinct_sampled_colors": 2968,
+      "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+      "target_exited": true,
+      "profile_removed": true,
+      "elapsed_seconds": 14.855,
+      "capture_round": 812
+    }
+  ],
+  "capture_runs": [
+    {
+      "round": 8,
+      "build_error": "停止采集并回收本次私有桌面进程组",
+      "binary_sha256": "83a1bdbe7367cb9c2a849c3b31f87c8034aa610abff60f5855532cfa961b6eca",
+      "errors": [
+        {
+          "id": "search-help",
+          "width": 1440,
+          "height": 900,
+          "sha256": null,
+          "error": "采集 PID 26920 未退出",
+          "notes": [],
+          "window_logical_size": [
+            1440,
+            900
+          ],
+          "target_pid": 26920,
+          "target_exited": false,
+          "profile_removed": true,
+          "elapsed_seconds": 46.258
+        }
+      ]
+    },
+    {
+      "round": 808,
+      "build_error": "停止采集并回收本次私有桌面进程组",
+      "binary_sha256": "afc5fdedb9e7a977b409528b351e138faebb22b29893558d9d4df3ba26fefd84",
+      "errors": [
+        {
+          "id": "search-diagnostic-dark",
+          "width": 1440,
+          "height": 900,
+          "sha256": "a997774ca2d4231e1ef1a5feae43739d41ab55b29baec360fb3767aa81eaaa04",
+          "error": "采集 PID 38220 未退出",
+          "notes": [],
+          "window_logical_size": [
+            1440,
+            900
+          ],
+          "target_pid": 38220,
+          "isolation": {
+            "isolated_profile": true,
+            "credential_backend": "memory",
+            "memory_secret_operations": 2,
+            "network_denied": true
+          },
+          "source_size": [
+            2164,
+            1397
+          ],
+          "distinct_sampled_colors": 2403,
+          "capture_method": "PrintWindow(PW_RENDERFULLCONTENT)",
+          "target_exited": false,
+          "profile_removed": false,
+          "elapsed_seconds": 75.556
+        }
+      ]
+    },
+    {
+      "round": 809,
+      "build_error": null,
+      "binary_sha256": "afc5fdedb9e7a977b409528b351e138faebb22b29893558d9d4df3ba26fefd84",
+      "errors": []
+    },
+    {
+      "round": 810,
+      "build_error": null,
+      "binary_sha256": "afc5fdedb9e7a977b409528b351e138faebb22b29893558d9d4df3ba26fefd84",
+      "errors": []
+    },
+    {
+      "round": 811,
+      "build_error": null,
+      "binary_sha256": "afc5fdedb9e7a977b409528b351e138faebb22b29893558d9d4df3ba26fefd84",
+      "errors": []
+    },
+    {
+      "round": 812,
+      "build_error": null,
+      "binary_sha256": "afc5fdedb9e7a977b409528b351e138faebb22b29893558d9d4df3ba26fefd84",
+      "errors": []
+    }
+  ]
+}

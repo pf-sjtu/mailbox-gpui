@@ -1,0 +1,66 @@
+2026-12-05T01:20:23.2176152+08:00 | PERL=MSYS2/clangarm64/bin/perl.exe CARGO_INCREMENTAL=0 CARGO_PROFILE_TEST_DEBUG=0
+已略去构建及链接输出，保留两次测试的原始断言、命中标识和退出码。
+
+cargo test -p mailbox-storage --test search_index round10_
+running 1 test
+test phrases::round10_exact_phrases_preserve_positions_in_search_count_and_pages ... FAILED
+
+failures:
+
+---- phrases::round10_exact_phrases_preserve_positions_in_search_count_and_pages stdout ----
+
+thread 'phrases::round10_exact_phrases_preserve_positions_in_search_count_and_pages' (31188) panicked at crates\storage\tests\search_index\phrases.rs:53:9:
+assertion `left == right` failed: AdvancedSearchQuery { text: "", phrases: ["retry retry"], ordered_terms: [Word(Phrase("retry retry"))], exclude_terms: [], exclude_phrases: [], account_id: None, folder_id: None, account_names: [], folder_names: [], folder_display_scopes: [], diagnostics: [], from: None, exclude_from: None, subject: None, to: None, filename: None, has_attachment: None, unread: None, flagged: None, quick: All, category: None, snoozed_after: None, created_after: None, created_before: None, date_after_epoch: None, date_before_epoch: None, sort: CreatedDesc }
+  left: [ce43e80c-121d-4480-8694-85bb03df4633, 1033850f-963f-41a8-b948-39493f8fff3f]
+ right: [ce43e80c-121d-4480-8694-85bb03df4633]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    phrases::round10_exact_phrases_preserve_positions_in_search_count_and_pages
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 14 filtered out; finished in 1.51s
+
+error: test failed, to rerun pass `-p mailbox-storage --test search_index`
+exit=101
+
+cargo test -p mailbox-gpui --lib --features ui-harness round10_
+running 3 tests
+test views::mail_search::form::parts::tests::round10_free_text_cannot_change_other_search_conditions ... FAILED
+test views::mail_search::form::parts::tests::round10_free_text_accepts_literal_words_and_quoted_phrases ... FAILED
+test views::mail_search::form::parts::tests::round10_advanced_literal_words_match_mail_text ... FAILED
+
+failures:
+
+---- views::mail_search::form::parts::tests::round10_free_text_cannot_change_other_search_conditions stdout ----
+
+thread 'views::mail_search::form::parts::tests::round10_free_text_cannot_change_other_search_conditions' (29296) panicked at crates\gpui-app\src\views\mail_search\form\parts\tests.rs:228:13:
+assertion `left == right` failed: to:prod → to:ops is:unread subject:notice has:attachment in:Inbox to:prod
+  left: SearchAst { tokens: [Field { name: To, value: "ops", negated: false }, Flag(Unread, true), Field { name: Subject, value: "notice", negated: false }, Flag(Attachment, true), Scope(In, ["Inbox"]), Field { name: To, value: "prod", negated: false }] }
+ right: SearchAst { tokens: [Field { name: To, value: "ops", negated: false }, Flag(Unread, true), Field { name: Subject, value: "notice", negated: false }, Flag(Attachment, true), Scope(In, ["Inbox"]), Word(Term("to:prod"))] }
+
+---- views::mail_search::form::parts::tests::round10_free_text_accepts_literal_words_and_quoted_phrases stdout ----
+
+thread 'views::mail_search::form::parts::tests::round10_free_text_accepts_literal_words_and_quoted_phrases' (29228) panicked at crates\gpui-app\src\views\mail_search\form\parts\tests.rs:253:9:
+assertion `left == right` failed
+  left: SearchAst { tokens: [Flag(Unread, true), Field { name: To, value: "prod", negated: false }, Word(Phrase("is:read retry")), OrJoin, Exclude(Term("draft"))] }
+ right: SearchAst { tokens: [Flag(Unread, true), Word(Term("to:prod")), Word(Phrase("is:read retry")), Word(Term("OR")), Word(Term("-draft"))] }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- views::mail_search::form::parts::tests::round10_advanced_literal_words_match_mail_text stdout ----
+
+thread 'views::mail_search::form::parts::tests::round10_advanced_literal_words_match_mail_text' (37620) panicked at crates\gpui-app\src\views\mail_search\form\parts\tests.rs:338:9:
+assertion `left == right` failed: to:prod, field 3
+  left: [00000000-0000-0000-0000-000000000002]
+ right: [00000000-0000-0000-0000-000000000001]
+
+
+failures:
+    views::mail_search::form::parts::tests::round10_advanced_literal_words_match_mail_text
+    views::mail_search::form::parts::tests::round10_free_text_accepts_literal_words_and_quoted_phrases
+    views::mail_search::form::parts::tests::round10_free_text_cannot_change_other_search_conditions
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 60 filtered out; finished in 1.29s
+
+error: test failed, to rerun pass `-p mailbox-gpui --lib`
+exit=101

@@ -1,0 +1,5 @@
+尊敬的赵娜：
+系统检测到账户 user@service.example.org 异地登录，若非本人操作请访问 http://mail.example.cn/detail/8n645bgo 冻结，或致电 18895508684。
+会议改期通知：请徐敏与北京晨曦数据服务有限公司对接人联系，邮箱 user@service.example.org，电话 18895508684。
+此致
+敬礼

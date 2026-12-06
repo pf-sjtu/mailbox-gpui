@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+env:
+  CARGO_INCREMENTAL: "0"
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  CARGO_PROFILE_TEST_DEBUG: "0"
+  CARGO_BUILD_JOBS: "2"
+
+jobs:
+  rust:
+    runs-on: windows-latest
+    env:
+      PERL: C:\Strawberry\perl\bin\perl.exe
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Perl for SQLCipher OpenSSL
+        run: choco install strawberryperl --no-progress -y
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        run: cargo fmt --all --check
+      - name: Clippy
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+      - name: Test
+        run: cargo test --locked --workspace --no-fail-fast
+
+  coverage:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: llvm-tools-preview
+      - name: Coverage
+        run: |
+          cargo install cargo-llvm-cov --locked
+          cargo llvm-cov --locked -p mailbox-core -p mailbox-backends -p mailbox-storage --all-targets --fail-under-lines 80
+
+  app-release:
+    # GitHub 托管的 Windows 11 ARM64，发布校验要求原生 ARM64 PE。
+    runs-on: windows-11-arm
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: stable-aarch64-pc-windows-msvc
+      - name: Select runner Perl for SQLCipher OpenSSL
+        shell: pwsh
+        run: |
+          $perlExe = (Get-Command perl.exe -CommandType Application -ErrorAction Stop).Source
+          "PERL=$perlExe" >> $env:GITHUB_ENV
+      - uses: Swatinem/rust-cache@v2
+      - name: Test release identity guard
+        run: python -B -m unittest discover -s tests -p test_release_identity.py
+      - name: Build and verify native ARM64 release
+        # 构建 mailbox-gpui 的 mailbox-app，再校验 PE、GUI 子系统和 --self-test。
+        run: python -B scripts/verify_reliability.py release
+      - name: Check release binary identity
+        run: python -B scripts/release_identity.py --exe target/release/mailbox-app.exe --require=--self-test

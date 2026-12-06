@@ -1,0 +1,10 @@
+{
+  "capture_binary_sha256": "041d2065fef19e7172bd4dcb2bdda3696b600ab58f925153b5b9c6b07da32cf7",
+  "capture_binary_bytes": 98940416,
+  "pe_machine": "0xaa64",
+  "binary_path_from_project": "本地验收产物，未随仓库发布",
+  "hashed_scene_count": 27,
+  "failed_scenes": [],
+  "initial_capture_binary_sha256": "8f0f82f54c9305b4773af6fde2420ffc8593d00cd0e28dcf6071a5f5fe979fce",
+  "initial_capture_binary": "本地验收产物，未随仓库发布"
+}

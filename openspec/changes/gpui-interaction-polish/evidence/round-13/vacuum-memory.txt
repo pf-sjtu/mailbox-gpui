@@ -1,0 +1,40 @@
+2026-12-05T03:43:44+08:00 baseline
+trial=1
+plain
+READY before_bytes=101715968 start_private_commit=2101248
+DONE total_ms=1228 vacuum_ms=1191 peak_commit=48754688 return_private_commit=26800128 peak_working_set=155713536
+CHECK after_bytes=81641472 rows=19661 integrity=ok cipher_integrity=n/a scratch_dirs=0
+cipher
+READY before_bytes=101724160 start_private_commit=2170880
+DONE total_ms=3554 vacuum_ms=3511 peak_commit=120336384 return_private_commit=120233984 peak_working_set=129646592
+CHECK after_bytes=81645568 rows=19661 integrity=ok cipher_integrity=ok (zero errors) scratch_dirs=0
+trial=2
+plain
+READY before_bytes=101715968 start_private_commit=2105344
+DONE total_ms=1125 vacuum_ms=1095 peak_commit=48787456 return_private_commit=26775552 peak_working_set=155738112
+CHECK after_bytes=81641472 rows=19661 integrity=ok cipher_integrity=n/a scratch_dirs=0
+cipher
+READY before_bytes=101724160 start_private_commit=2183168
+DONE total_ms=3522 vacuum_ms=3487 peak_commit=120369152 return_private_commit=120258560 peak_working_set=129675264
+CHECK after_bytes=81645568 rows=19661 integrity=ok cipher_integrity=ok (zero errors) scratch_dirs=0
+
+2026-12-05T03:47:21+08:00 scoped-file
+trial=1
+plain
+READY before_bytes=101715968 start_private_commit=2105344
+DONE total_ms=1350 vacuum_ms=1318 peak_commit=21557248 return_private_commit=13352960 peak_working_set=128643072
+CHECK after_bytes=81641472 rows=19661 integrity=ok cipher_integrity=n/a scratch_dirs=0
+cipher
+READY before_bytes=101724160 start_private_commit=2170880
+DONE total_ms=5332 vacuum_ms=5300 peak_commit=22577152 return_private_commit=21495808 peak_working_set=32092160
+CHECK after_bytes=81645568 rows=19661 integrity=ok cipher_integrity=ok (zero errors) scratch_dirs=0
+trial=2
+plain
+READY before_bytes=101715968 start_private_commit=2101248
+DONE total_ms=1229 vacuum_ms=1195 peak_commit=21577728 return_private_commit=13348864 peak_working_set=128663552
+CHECK after_bytes=81641472 rows=19661 integrity=ok cipher_integrity=n/a scratch_dirs=0
+cipher
+READY before_bytes=101724160 start_private_commit=2166784
+DONE total_ms=5215 vacuum_ms=5183 peak_commit=22306816 return_private_commit=21508096 peak_working_set=31821824
+CHECK after_bytes=81645568 rows=19661 integrity=ok cipher_integrity=ok (zero errors) scratch_dirs=0
+

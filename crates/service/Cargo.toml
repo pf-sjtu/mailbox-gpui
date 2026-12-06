@@ -1,0 +1,49 @@
+[package]
+name = "mailbox-service"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+axum.workspace = true
+rand.workspace = true
+subtle = "2.6"
+chrono = "0.4.45"
+dirs = "6"
+base64.workspace = true
+mail-parser.workspace = true
+mailbox-core.workspace = true
+mailbox-backends.workspace = true
+mailbox-storage.workspace = true
+mailbox-sync.workspace = true
+mime_guess = "2.0.5"
+native-tls.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.11.0"
+tempfile.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+url.workspace = true
+uuid.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+mailbox-windows-events = { path = "../windows-events" }
+winreg = "0.55.0"
+windows = { version = "0.61.3", features = ["Data_Xml_Dom", "UI_Notifications", "Foundation", "Networking_Connectivity"] }
+
+[dev-dependencies]
+mailbox-storage = { workspace = true, features = ["test-secret-store"] }
+reqwest.workspace = true
+
+[features]
+default = ["sqlcipher"]
+sqlcipher = ["mailbox-storage/sqlcipher"]
+# 开发调试：显式启用 `mailbox-gpui/debug-console` 时保留 Windows 控制台输出 Rust 日志。
+debug-console = []
+ui-harness = ["mailbox-storage/ui-harness"]
+pop3-loopback-fixture = ["mailbox-backends/insecure-tls-sandbox"]
+
+[lints]
+workspace = true

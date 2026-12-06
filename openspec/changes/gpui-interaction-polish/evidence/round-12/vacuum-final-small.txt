@@ -1,0 +1,33 @@
+2026-12-05T03:18:51.8207933+08:00
+    Blocking waiting for file lock on build directory
+   Compiling mailbox-storage v0.1.0 (crates\storage)
+    Finished `test` profile [unoptimized] target(s) in 58.29s
+     Running tests\search_index\main.rs (target\debug\deps\search_index-9b8799d76277f716.exe)
+
+running 1 test
+mixed N=720 bytes=474564 min=273 p50=305 p90=1346 max=3738
+v52 db_bytes=4653056 pages=1136 free_pages=0 wal_bytes=0 auto_vacuum=0
+migration batches=46 elapsed_ms=1825 sampled_main_plus_wal_peak_bytes=11252368
+v54_before db_bytes=6926336 pages=1691 free_pages=535 wal_bytes=0 auto_vacuum=0
+reclaim_elapsed_ms=319 vacuum_elapsed_ms=168
+v54_after db_bytes=4706304 pages=1149 free_pages=0 wal_bytes=0 auto_vacuum=2
+v53 db_bytes=6782976 pages=1656 free_pages=0 wal_bytes=0 auto_vacuum=0
+migration batches=46 elapsed_ms=6182 sampled_main_plus_wal_peak_bytes=12092696
+v54_before db_bytes=7655424 pages=1869 free_pages=713 wal_bytes=0 auto_vacuum=0
+reclaim_elapsed_ms=243 vacuum_elapsed_ms=90
+v54_after db_bytes=4706304 pages=1149 free_pages=0 wal_bytes=0 auto_vacuum=2
+short N=720 bytes=164406 min=163 p50=270 p90=289 max=293
+v52 db_bytes=3112960 pages=760 free_pages=0 wal_bytes=0 auto_vacuum=0
+migration batches=46 elapsed_ms=701 sampled_main_plus_wal_peak_bytes=8495496
+v54_before db_bytes=4214784 pages=1029 free_pages=228 wal_bytes=0 auto_vacuum=0
+reclaim_elapsed_ms=116 vacuum_elapsed_ms=45
+v54_after db_bytes=3170304 pages=774 free_pages=0 wal_bytes=0 auto_vacuum=2
+v53 db_bytes=4288512 pages=1047 free_pages=0 wal_bytes=0 auto_vacuum=0
+migration batches=46 elapsed_ms=589 sampled_main_plus_wal_peak_bytes=9081200
+v54_before db_bytes=4804608 pages=1173 free_pages=372 wal_bytes=0 auto_vacuum=0
+reclaim_elapsed_ms=95 vacuum_elapsed_ms=34
+v54_after db_bytes=3170304 pages=774 free_pages=0 wal_bytes=0 auto_vacuum=2
+test round12_corpus::round12_reclaim_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 26 filtered out; finished in 34.56s
+

@@ -1,0 +1,9 @@
+running 1 test
+test round13_vacuum_probe ...
+ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.27s
+cipher
+READY before_bytes=101724160 start_private_commit=2166784
+DONE total_ms=12864 vacuum_ms=12791 peak_commit=23859200 return_private_commit=20590592 peak_working_set=33497088
+CHECK after_bytes=81645568 rows=19661 integrity=ok cipher_integrity=ok (zero errors) scratch_dirs=0
+2026-12-05T03:57:00+08:00 {'file': '.mailbox-vacuum-WZ2obe\\scratch-0.sqlite', 'sample_bytes': 4096, 'sqlite_magic': False} scratch_dirs=0

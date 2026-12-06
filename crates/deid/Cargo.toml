@@ -1,0 +1,26 @@
+[package]
+name = "mailbox-deid"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "独立本地文本 PII 检测库：规则层 + ONNX Runtime (QNN/NPU) NER"
+
+[features]
+default = ["npu"]
+# NPU 推理后端：加载 onnxruntime.dll 并注册 QNN EP。关闭后仅剩规则层。
+npu = ["dep:ort"]
+
+[dependencies]
+regex = "1.11"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokenizers.workspace = true
+tracing.workspace = true
+ort = { workspace = true, optional = true }
+
+[dev-dependencies]
+rand.workspace = true
+
+[lints]
+workspace = true

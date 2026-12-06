@@ -1,0 +1,30 @@
+cargo fmt --all --check
+exit 0
+
+cargo clippy --workspace --all-targets -- -D warnings
+exit 0
+Blocking waiting for file lock on build directory
+    Checking mailbox-service v0.1.0 (crates\service)
+    Finished `dev` profile [unoptimized] target(s) in 40.23s
+
+cargo clippy -p mailbox-gpui --all-targets --features ui-harness -- -D warnings
+exit 0
+Checking mailbox-gpui v0.1.0 (crates\gpui-app)
+    Finished `dev` profile [unoptimized] target(s) in 13.00s
+
+cargo test --workspace --no-fail-fast
+exit 0
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+targets / passed / failed / ignored: [88, 1379, 0, 46]
+MSVC warnings: LNK4098, LNK4099, LNK4204
+
+openspec validate gpui-interaction-polish --strict
+exit 0
+Change 'gpui-interaction-polish' is valid
+
+capture: 29/29 verified PNGs
+binary: dcff43af8119cb82d11cb71b60335c2986c2b371b2699fba9eea4f53421d1895
+drag deltas: {'drag-messages': [15.0, 22.33], 'drag-messages-dark': [15.0, 22.33], 'drag-folder-deny': [15.67, 22.33], 'drag-folder-deny-dark': [15.67, 22.33]}

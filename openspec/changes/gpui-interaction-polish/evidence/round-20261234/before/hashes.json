@@ -1,0 +1,29 @@
+{
+  "source_round": "round-20261220",
+  "binary_sha256": "bfcf769103cbea0088d23c4e6ba2dab1822bd1802b3bb26fe61a46bb8f35ecb3",
+  "scenarios": {
+    "menu-row-edge": "90cc3e27ae77f60ab6d9e3aa6e8f9c8ff8adf4be3ad9aaf574cfa6ac7a5a9df4",
+    "menu-row-edge-dark": "bbe166932e3687b326788d0c10e7ba4d05a2c1cb626aa4e1fc2ee5054f5e6b7f",
+    "menu-trash": "dff7e0164b1d0d05ce372f891848e8c5369925c58ea2e63bb1ef4c42bcb41ee5",
+    "menu-trash-dark": "ec4cab9ad60d9c5b9838056a527995cc5a0959ac750fca425c0572062d13d82c",
+    "menu-reader": "2e73949d931e1dcb7e10095f9276b8d97b3ca626fd6e79641069d24a9cef2b97",
+    "menu-reader-dark": "96d3081dd84bf2a47a26d07413c55ef9c8576807e79cd187cf67cb619b3030e1",
+    "reader-selection-short": "831d89f49ddb75d3057201fca38ed34f43b122db59b0a7bb0c33c4a4023cf600",
+    "reader-selection-short-dark": "a4d3f67f8e0f5d7751d6fd4e06f471aebf343b7a0e7f6aab6e10c02ba2457393",
+    "reader-input-shortcuts": "1f9a4a217a7ba3eb3eceb79be704cc23839732b2a2fbed4ddb9fb79e55278fb2",
+    "reader-input-shortcuts-dark": "3325c3c7d149955d22c8775a443328dc6c5a72bf63048705a513adb4d3fe76ee",
+    "quick-filters-480": "70a83d8cfc34864c540b705b188a5127379566483d44f5a740ff4f4014646fb3",
+    "quick-filters-480-dark": "8c28604c795ac44886d2762d60dfecd05c2ae43b06bd13669dbd5c33fa6e8f44",
+    "drag-messages": "38bba0af7aedae4843504acac8f9086dc2b65eafaa4b96fcedbf0e0d341a7e84",
+    "drag-messages-dark": "b431c772c40d6b403c569aa166345220fa5f6dd2a6e888506788e26decafd77c",
+    "drag-folder-deny": "8016c7b96dc1333569ea875911fdd02862d5fede6ba5eaddbf4e7196abcbf43e",
+    "drag-folder-deny-dark": "3d947f4d626a0d219c76b4485cac2299b3a4d926a356c6d0bbc41963fcae139a",
+    "drag-account-order": "7a8ec218122afe7e60cf9ac682804bb247c9b6d8dac83a260f0ec9a0726b4119",
+    "drag-account-order-dark": "7f28a68325d516b01c673a1e590e7c490bd618b2a89049b3d5fa9e3e6f45fc35",
+    "drag-folder-order": "0d1cab9ad184e56d368fb37e402e14855096a2b2d9f3caaf13eac915582a14f8",
+    "drag-folder-order-dark": "b86dedb51c20d4754e6f67ed141fd9b5515d2f49adbcfd9e6a095db8887e29fc",
+    "menu-attachment": "df4baa9af87e0165fba2ec25aba9c866876e17854056e12bbbeda400f009b729",
+    "menu-attachment-dark": "196ff3ee83e7f644377ad6f5b39abf4fa691cfc6ac462e8025bd7e67eddfa646",
+    "drag-messages-commit": "befc953455e40307074932f9dc96e5b2344a41d58478ba01fbcf2fbea9e000c9"
+  }
+}

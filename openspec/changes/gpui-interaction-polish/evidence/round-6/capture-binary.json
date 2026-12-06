@@ -1,0 +1,10 @@
+{
+  "capture_binary_sha256": "4a1b3383f9a0e4be73e87455995e0c6ff6280517d6473cbe7d251406196a0d7c",
+  "capture_binary_bytes": 99040256,
+  "pe_machine": "0xaa64",
+  "binary_path_from_project": "本地验收产物，未随仓库发布",
+  "baseline_binary_sha256": "041d2065fef19e7172bd4dcb2bdda3696b600ab58f925153b5b9c6b07da32cf7",
+  "baseline_binary_path_from_project": "本地验收产物，未随仓库发布",
+  "png_verified_after": 12,
+  "png_verified_before": 12
+}

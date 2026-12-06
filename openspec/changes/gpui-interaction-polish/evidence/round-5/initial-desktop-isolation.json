@@ -1,0 +1,28 @@
+{
+  "private_desktop": "MailboxAcceptance-46501a2cb4e24dc08f5a5d4e52f54126",
+  "input_desktop_before": "Default",
+  "before": {
+    "foreground_hwnd": 786626,
+    "cursor": [
+      1423,
+      924
+    ],
+    "last_input_tick": 65420390
+  },
+  "samples": 1115,
+  "foreground_changes": 13,
+  "cursor_changes": 234,
+  "cursor_changes_with_last_input_change": 232,
+  "worker_pid": 23636,
+  "worker_exit_code": 1,
+  "private_desktop_closed": true,
+  "after": {
+    "foreground_hwnd": 65820,
+    "cursor": [
+      1093,
+      841
+    ],
+    "last_input_tick": 65582328
+  },
+  "input_desktop_after": "Default"
+}

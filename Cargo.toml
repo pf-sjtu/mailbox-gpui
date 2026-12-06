@@ -1,0 +1,110 @@
+[workspace]
+members = [
+    "crates/core",
+    "crates/backends",
+    "crates/storage",
+    "crates/sqlite-vacuum",
+    "crates/sync",
+    "crates/service",
+    "crates/agent-cli",
+    "crates/gpui-app",
+    "crates/deid",
+    "crates/deid-server",
+    "crates/keyring",
+    "crates/windows-events",
+]
+exclude = ["crates/vendor/async-imap", "crates/vendor/imap-proto"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/pf-sjtu/mailbox-gpui"
+
+[workspace.dependencies]
+async-trait = "0.1.89"
+mailbox-service = { path = "crates/service" }
+mailbox-backends = { path = "crates/backends" }
+mailbox-core = { path = "crates/core" }
+mailbox-keyring = { path = "crates/keyring" }
+mailbox-sync = { path = "crates/sync" }
+mailbox-storage = { path = "crates/storage" }
+mailbox-windows-events = { path = "crates/windows-events" }
+ammonia = "4.2.5"
+chrono = "0.4.45"
+gpui-kit = "=0.11.0"
+html5ever = "0.38.0"
+muda = "0.19.3"
+tray-icon = "0.24.2"
+url = "2"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+tempfile = "3.27.0"
+thiserror = "2.0.18"
+tokio = { version = "1.52.3", features = ["macros", "rt-multi-thread", "time", "net", "io-util", "sync"] }
+urlencoding = "2.1.3"
+uuid = { version = "1.23.2", features = ["serde", "v4", "v5"] }
+
+# 业务依赖在早期集中声明，具体 crate 按任务渐进启用。
+async-imap = { version = "0.11.2", default-features = false, features = ["runtime-tokio"] }
+async-native-tls = { version = "0.6.0", default-features = false, features = ["runtime-tokio"] }
+base64 = "0.22.1"
+encoding_rs = "0.8.41"
+futures-util = "0.3.31"
+keyring = "4.0.1"
+keyring-core = "1.0.0"
+windows-native-keyring-store = { version = "1.1.0", default-features = false }
+hickory-resolver = { version = "0.26.1", default-features = true }
+jieba-rs = "0.10.1"
+lettre = "0.11.22"
+mail-builder = "0.4.4"
+mail-parser = { version = "0.11.3", features = ["full_encoding"] }
+oauth2 = { version = "5.0.0", default-features = false }
+native-tls = "0.2.18"
+tokio-openssl = "0.6.5"
+openssl = "0.10.81"
+rustls-native-certs = "0.8.1"
+ntlmclient = "0.2.0"
+quick-xml = { version = "0.40.1", features = ["serialize"] }
+regex = "1.12.2"
+reqwest = { version = "0.13.4", default-features = false, features = ["native-tls", "charset", "http2", "system-proxy", "socks", "form", "json"] }
+rusqlite = { version = "0.40.2", features = ["bundled", "cache", "fallible_uint", "limits"] }
+socket2 = "0.6.5"
+zstd = "0.13.3"
+
+# 独立本地脱敏服务（crates/deid*）：与 mailbox-* 业务 crate 完全解耦。
+axum = "0.8.9"
+# ort 目前只发布 2.0.0 预发布线；rc.13 发布于 2026-07-28，满足 ≥7 天要求。
+ort = { version = "2.0.0-rc.13", default-features = false, features = ["std", "ndarray", "qnn", "load-dynamic", "api-22"] }
+tokenizers = "0.23.2"
+toml = "1.1.4"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["fmt", "env-filter"] }
+rand = "0.10.2"
+tower = "0.5.3"
+
+[patch.crates-io]
+# 邮件大小扩为 RFC 9051 number64。其余协议保持 Cargo.lock 锁定版本。
+async-imap = { path = "crates/vendor/async-imap" }
+imap-proto = { path = "crates/vendor/imap-proto" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = "warn"
+pedantic = "warn"
+
+# 发布构建：thin LTO + 单 codegen unit 换取体积与热路径性能；剥离调试信息减小安装包。
+# panic 保持 unwind：Tauri 命令/插件依赖 unwind 边界，abort 会让单个命令 panic 直接退出进程。
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"
+
+# 开发构建只保留行号表：回溯可定位且链接/增量编译更快。
+[profile.dev]
+debug = "line-tables-only"
