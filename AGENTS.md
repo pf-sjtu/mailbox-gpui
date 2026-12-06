@@ -4,7 +4,7 @@
 
 - 交流、注释和文档默认用简体中文。Windows 优先使用 ARM64 工具链（`aarch64-pc-windows-msvc`）。桌面客户端采用纯原生 Rust + GPUI（`crates/gpui-app`，基于 `gpui-kit = "=0.11.0"`），应用服务与协议编排位于无 UI 耦合的 `crates/service` 库（`mailbox-service`），`core` 不依赖任何 UI 框架。
 - 迭代阶段使用同一套 Cargo 输出目录，先跑 `cargo check -p <crate>` 和定向测试。低磁盘模式关闭 Cargo 增量缓存并去掉测试调试符号（`$env:CARGO_INCREMENTAL='0'; $env:CARGO_PROFILE_TEST_DEBUG='0'`）。交付前执行相关完整门禁。命令、取舍和清理范围见 [工程流程](docs/engineering-workflow.md)。
-- 改动可运行代码或构建配置后，必须通过 `python scripts/verify_reliability.py release` 重建正式 ARM64 Release（`cargo build --release -p mailbox-gpui --bin mailbox-app`）并生成产物核验、体积统计与构建回执。仅文档、注释或规划的改动可跳过。
+- 改动可运行代码或构建配置后，必须通过 `python scripts/verify_reliability.py release` 重建正式 ARM64 Release（`cargo build --release -p mailbox-gpui --bin mailbox-app`）并生成产物核验、体积统计与构建回执。脚本会先按完整路径结束从该产物目录运行的 Mailbox（`scripts/stop_release_app.py`），无需等用户手动退出。仅文档、注释或规划的改动可跳过。
 - Windows 默认交付 ARM64 标准 Release `target/release/mailbox-app.exe`，停用内嵌脱敏运行时的便携打包。普通启动和开机启动使用 GUI 子系统（无命令行窗口或后台控制台），显式 `debug-console` feature 才允许控制台。应用移动后能识别旧开机启动项并防止重复登记。验收优先使用隐藏、隔离环境或 `--self-test`。
 - 公开发布走 [Release 工作流](.github/workflows/release.yml)，推送 `v*` 标签后要求 Windows ARM64/x64 均成功，macOS ARM64/Linux x64 为实验目标。手动触发只生成 Actions 产物。公开仓库禁止提交真实账户、凭据、私有服务器地址及含真实邮件的截图。诊断示例从环境变量选择账户、端点和隔离数据目录，缺失必填参数立即退出。变量见 [.env.example](.env.example)。
 - 排障要用真实配置、真实账户和端点复跑。原生诊断只运行源码、哈希与支持参数都匹配发布清单的产物。记录真实证据和剩余缺口。真实服务端写入、对外发信和外部模型处理邮件遵守用户授权。

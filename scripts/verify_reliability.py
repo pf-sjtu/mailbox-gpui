@@ -10,6 +10,7 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from release_identity import source_hash, write_json
+from stop_release_app import stop_running
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 root = Path(__file__).resolve().parents[1]
@@ -39,6 +40,8 @@ env = os.environ.copy()
 target_dir = (root / (args.target_dir or Path(env.get("CARGO_TARGET_DIR", "target")))).resolve()
 if args.stage == "release":
     env["CARGO_TARGET_DIR"] = str(target_dir)
+    for process in stop_running(target_dir / "release"):
+        print(f"STOPPED pid={process['pid']} {process['path']}", flush=True)
 if not env.get("PERL") and Path(r"C:\msys64\clangarm64\bin\perl.exe").is_file():
     env["PERL"] = r"C:\msys64\clangarm64\bin\perl.exe"
 env.setdefault("CARGO_INCREMENTAL", "0")
