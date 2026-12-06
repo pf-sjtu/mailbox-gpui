@@ -80,9 +80,11 @@ jobs:
           - platform: macos-arm64
             runner: macos-latest
             target: aarch64-apple-darwin
+            toolchain: stable
           - platform: linux-x64
             runner: ubuntu-latest
             target: x86_64-unknown-linux-gnu
+            toolchain: "1.97.0"
     env:
       TARGET: ${{ matrix.target }}
       PACKAGE: mailbox-${{ matrix.platform }}
@@ -92,7 +94,7 @@ jobs:
           persist-credentials: false
       - uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: "1.97.0"
+          toolchain: ${{ matrix.toolchain }}
           targets: ${{ matrix.target }}
       - name: Install Linux native libraries
         if: runner.os == 'Linux'

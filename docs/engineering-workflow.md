@@ -42,6 +42,8 @@ python scripts/verify_reliability.py release
 
 [Release 工作流](../.github/workflows/release.yml) 由 `v*` 标签推送或手动运行触发。两个 Windows 作业均需成功，`windows-11-arm` 构建 `aarch64-pc-windows-msvc`，`windows-latest` 构建 `x86_64-pc-windows-msvc`。两套 ZIP 均包含应用、Agent CLI、README 与双许可文本，并单独附 SHA-256 校验文件。实验作业在 `macos-latest` 和 `ubuntu-latest` 构建 macOS ARM64 / Linux x64，成功时提供保留可执行权限的 `.tar.gz` 及校验文件。手动运行的构建文件从 Actions 下载。标签运行还将成功产物上传至 GitHub Releases。
 
+macOS ARM64 实验作业使用 Rust `stable`。该平台的 `gpui-pre-macos` 依赖调用了 `map_or_default`，Rust 1.97.0 会报 `E0658`（`result_option_map_or_default`）。Windows 和 Linux Release 继续固定在 Rust 1.97.0。
+
 在同架构 Windows 上可按 [README 的源码构建命令](../README.md#从源码构建) 复现。编译完成后运行相应的产物校验，新版校验脚本默认沿用 ARM64。
 
 ```powershell

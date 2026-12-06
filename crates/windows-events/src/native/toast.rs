@@ -17,17 +17,17 @@ use windows::{
                 STGM_READWRITE,
                 StructuredStorage::{
                     InitPropVariantFromCLSID, PROPVARIANT, PROPVARIANT_0, PROPVARIANT_0_0,
-                    PROPVARIANT_0_0_0, PropVariantClear, PropVariantToStringAlloc,
+                    PROPVARIANT_0_0_0, PropVariantToStringAlloc,
                 },
             },
             Variant::VT_LPWSTR,
         },
         UI::Shell::{
             FOLDERID_Programs, IShellLinkW, KF_FLAG_DONT_VERIFY, PropertiesSystem::IPropertyStore,
-            SHGetKnownFolderPath, ShellLink,
+            SHGetKnownFolderPath, SHStrDupW, ShellLink,
         },
     },
-    core::{GUID, HSTRING, Interface, PWSTR},
+    core::{GUID, HSTRING, Interface},
 };
 
 // 协议型 Win32 Toast 在通知中心使用这个稳定的快捷方式属性。此 GUID 没有 COM 类注册。
@@ -66,16 +66,13 @@ fn start_menu_programs() -> io::Result<PathBuf> {
 }
 
 fn shortcut_identity(store: &IPropertyStore) -> windows::core::Result<String> {
-    // SAFETY: GetValue 产生的 PROPVARIANT 和转换后的字符串分别按 COM 约定清理。
+    // SAFETY: PROPVARIANT 自行析构，转换出的独立字符串由调用方释放。
     unsafe {
-        let mut value = store.GetValue(std::ptr::from_ref(&PKEY_AppUserModel_ID))?;
-        let identity = PropVariantToStringAlloc(&raw const value).and_then(|value| {
-            let result = value.to_string().map_err(windows::core::Error::from);
-            CoTaskMemFree(Some(value.0.cast()));
-            result
-        });
-        let _ = PropVariantClear(&raw mut value);
-        identity
+        let value = store.GetValue(std::ptr::from_ref(&PKEY_AppUserModel_ID))?;
+        let identity = PropVariantToStringAlloc(&raw const value)?;
+        let result = identity.to_string().map_err(windows::core::Error::from);
+        CoTaskMemFree(Some(identity.0.cast()));
+        result
     }
 }
 
@@ -105,14 +102,13 @@ fn write_shortcut(path: &Path, executable: &Path, app_id: &str) -> io::Result<()
             .map_err(io::Error::other)?;
         link.SetDescription(&HSTRING::from("Mailbox"))
             .map_err(io::Error::other)?;
-        let identity = HSTRING::from(app_id);
+        // PROPVARIANT 的析构会释放 VT_LPWSTR，必须使用 COM 分配的字符串副本。
+        let identity = SHStrDupW(&HSTRING::from(app_id)).map_err(io::Error::other)?;
         let value = PROPVARIANT {
             Anonymous: PROPVARIANT_0 {
                 Anonymous: ManuallyDrop::new(PROPVARIANT_0_0 {
                     vt: VT_LPWSTR,
-                    Anonymous: PROPVARIANT_0_0_0 {
-                        pwszVal: PWSTR(identity.as_ptr().cast_mut()),
-                    },
+                    Anonymous: PROPVARIANT_0_0_0 { pwszVal: identity },
                     ..PROPVARIANT_0_0::default()
                 }),
             },
@@ -120,14 +116,14 @@ fn write_shortcut(path: &Path, executable: &Path, app_id: &str) -> io::Result<()
         store
             .SetValue(std::ptr::from_ref(&PKEY_AppUserModel_ID), &raw const value)
             .map_err(io::Error::other)?;
-        let mut activator = InitPropVariantFromCLSID(std::ptr::from_ref(&PROTOCOL_TOAST_CLSID))
+        let activator = InitPropVariantFromCLSID(std::ptr::from_ref(&PROTOCOL_TOAST_CLSID))
             .map_err(io::Error::other)?;
-        let result = store.SetValue(
-            std::ptr::from_ref(&PKEY_AppUserModel_ToastActivatorCLSID),
-            &raw const activator,
-        );
-        let _ = PropVariantClear(&raw mut activator);
-        result.map_err(io::Error::other)?;
+        store
+            .SetValue(
+                std::ptr::from_ref(&PKEY_AppUserModel_ToastActivatorCLSID),
+                &raw const activator,
+            )
+            .map_err(io::Error::other)?;
         store.Commit().map_err(io::Error::other)?;
         persist.Save(&destination, true).map_err(io::Error::other)
     }
@@ -162,7 +158,7 @@ mod tests {
     use windows::Win32::{
         System::{
             Com::{STGM, STGM_READ, StructuredStorage::PropVariantToGUID},
-            Variant::{VT_CLSID, VT_EMPTY},
+            Variant::VT_CLSID,
         },
         UI::Shell::SLGP_RAWPATH,
     };
@@ -198,21 +194,35 @@ mod tests {
         let store: IPropertyStore = link.cast()?;
         // SAFETY: GetValue returns an owned property on the test apartment.
         unsafe {
-            let mut value =
+            let value =
                 store.GetValue(std::ptr::from_ref(&PKEY_AppUserModel_ToastActivatorCLSID))?;
-            let kind = value.Anonymous.Anonymous.vt;
-            let guid = if kind == VT_EMPTY {
-                Ok(None)
-            } else {
-                PropVariantToGUID(&raw const value).map(Some)
-            };
-            let _ = PropVariantClear(&raw mut value);
-            assert!(
-                kind == VT_CLSID || kind == VT_EMPTY,
-                "快捷方式需保存 CLSID 属性类型"
-            );
-            guid
+            if value.is_empty() {
+                return Ok(None);
+            }
+            assert_eq!(value.vt(), VT_CLSID, "快捷方式需保存 CLSID 属性类型");
+            PropVariantToGUID(&raw const value).map(Some)
         }
+    }
+
+    #[test]
+    fn toast_shortcut_persists_new_notification_identity() {
+        let dir = tempfile::tempdir().expect("隔离目录");
+        let link_path = dir.path().join("notifications.lnk");
+        let executable = dir.path().join("fixture.exe");
+        std::fs::write(&executable, []).expect("隔离可执行文件占位");
+        in_apartment(|| {
+            let app_id = "dev.mailbox.test";
+            write_shortcut(&link_path, &executable, app_id)?;
+            let link = load_test_shortcut(&link_path, STGM_READ).map_err(io::Error::other)?;
+            let store: IPropertyStore = link.cast().map_err(io::Error::other)?;
+            assert_eq!(shortcut_identity(&store).map_err(io::Error::other)?, app_id);
+            assert_eq!(
+                read_test_activator(&link_path).map_err(io::Error::other)?,
+                Some(PROTOCOL_TOAST_CLSID)
+            );
+            Ok(())
+        })
+        .expect("原生快捷方式属性往返");
     }
 
     #[test]

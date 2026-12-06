@@ -73,6 +73,8 @@ fn executable_rejects_missing_npu_and_allows_opted_in_rules_only() {
             .arg("--config")
             .arg(&config)
             .env("RUST_LOG", "info")
+            // 固定文本日志格式，避免字段名和等号被 ANSI 转义序列分隔。
+            .env("NO_COLOR", "1")
             .output()
             .unwrap()
     };
@@ -82,8 +84,8 @@ fn executable_rejects_missing_npu_and_allows_opted_in_rules_only() {
     let permissive = run(false);
     let output = String::from_utf8_lossy(&permissive.stdout);
     assert!(permissive.status.success(), "{output}");
-    assert!(output.contains("deid-server 已启动"));
-    assert!(output.contains("degraded=true"));
-    assert!(output.contains("npu_active=false"));
+    assert!(output.contains("deid-server 已启动"), "{output}");
+    assert!(output.contains("degraded=true"), "{output}");
+    assert!(output.contains("npu_active=false"), "{output}");
     assert!(!output.contains("local-fixture-token"));
 }

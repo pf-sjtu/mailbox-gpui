@@ -5165,7 +5165,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-agent"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "mailbox-core",
@@ -5181,7 +5181,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-backends"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "async-imap",
  "async-native-tls",
@@ -5211,7 +5211,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "hickory-resolver",
@@ -5231,7 +5231,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-deid"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "ort",
  "rand 0.10.2",
@@ -5245,7 +5245,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-deid-server"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "axum",
  "mailbox-deid",
@@ -5266,7 +5266,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-gpui"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "ammonia",
  "base64 0.22.1",
@@ -5291,7 +5291,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-keyring"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "keyring-core",
  "thiserror 2.0.20",
@@ -5301,7 +5301,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-service"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "async-trait",
  "axum",
@@ -5333,14 +5333,14 @@ dependencies = [
 
 [[package]]
 name = "mailbox-sqlite-vacuum"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "rusqlite",
 ]
 
 [[package]]
 name = "mailbox-storage"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "aes-gcm",
  "fs4",
@@ -5361,7 +5361,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-sync"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "async-trait",
  "mailbox-backends",
@@ -5377,7 +5377,7 @@ dependencies = [
 
 [[package]]
 name = "mailbox-windows-events"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "tempfile",
  "windows 0.61.3",
